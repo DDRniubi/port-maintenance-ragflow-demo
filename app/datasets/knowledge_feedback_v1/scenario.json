@@ -1,0 +1,36 @@
+{
+  "question": "请根据原手册物理第131页的检查记录说明，回答当前要求记录或保存哪些信息？",
+  "work_order_id": "WO-DEMO-01",
+  "title": "检查记录要求的来源范围纠正",
+  "baseline_source_id": "V2",
+  "scope": "只纠正原手册要求与软件演示字段的适用范围，不更改技术阈值。",
+  "default_problem": "原问题指向原手册物理第 131 页。当前演示版本检索到的是 V2 软件测试字段，需要补充纠正依据，避免将演示字段理解为原手册新增要求。",
+  "default_correction": "原手册要求检查报告签名并注明日期，在钢丝绳整个使用寿命及更换后保存报告；将检查数据与历史报告比较以识别趋势；将钢丝绳检查标准建议纳入项目运维手册；保留检查记录及旧版检查报告。record_id、image_id、source_page、inspector_name、inspection_date、document_version 是既有 V2 软件演示修订中的字段，应明确标注为模拟内容，不能作为原手册新增要求。",
+  "sources": [
+    {
+      "source_id": "V1",
+      "title": "公开原手册选页",
+      "kind": "official_excerpt",
+      "text": "l. Inspection reports. In addition to planning and carrying out an inspection program, it is necessary to store and analyze the data. Appendix E includes a sample inspection report form. Inspection reports must be signed and dated. They should be kept for the life of the rope and after its replacement. The report data should be compared with previous reports to identify trends. Include a recommendation to include inspection criteria for wire rope in the project O&M manual. Retain inspection records and old version(s) of inspection reports.",
+      "node_id": "p131-text-y296-x72",
+      "source_page": 131,
+      "package_page": 7,
+      "pdf_relative": "datasets/dynamic_kb_demo_materials_v1/V1/钢丝绳手册摘录_V1.pdf",
+      "pdf_sha256": "225a89c65585d603b7435376d1c34c9d3b2f6fa7194d0f7c6308fc612999aa99",
+      "source_database": "outputs/dynamic_kb_qwen_validation_20261103/final_validation/knowledge.sqlite"
+    },
+    {
+      "source_id": "V2",
+      "title": "既有 V2 软件演示修订",
+      "kind": "demo_revision",
+      "text": "l. DEMO ONLY - inspection record amendment (not a USACE revision). For this software test, each demonstration record includes record_id, image_id, source_page, inspector_name, inspection_date and document_version. The sample record_id is DEMO-ROPE-002; document_version is V2. This synthetic paragraph tests text updates and source tracing only. Technical thresholds elsewhere in the source remain unchanged.",
+      "node_id": "p131-text-y296-x72",
+      "source_page": 131,
+      "package_page": 7,
+      "pdf_relative": "datasets/dynamic_kb_demo_materials_v1/V2/钢丝绳手册摘录_V2_演示修订.pdf",
+      "pdf_sha256": "0a115633dd29dc8cde8a15865969fdcd2fbe2a89739d1a6f41867fbd4c65ceee",
+      "source_database": "outputs/dynamic_kb_qwen_validation_20261103/final_validation/knowledge.sqlite"
+    }
+  ],
+  "provenance": "来源正文取自工程既有 SQLite 中的 PDF 解析节点，同时核对本地 PDF 的 SHA-256；没有重新制作或冒充官方修订。"
+}

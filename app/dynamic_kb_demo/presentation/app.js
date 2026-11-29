@@ -1,0 +1,33 @@
+let state=null,busy=false;
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function evidenceCard(e,i){return `<div class="evidence-item">${e.image_url?`<img class="image-evidence" src="${esc(e.image_url)}" alt="检索返回的参考图片">`:''}<a href="${esc(e.pdf_url)}" target="_blank">E${i+1} · 原手册物理P${e.source_pdf_page} / 摘录P${e.package_pdf_page} ↗</a>${e.media_origin_source_page?`<p>图片原始出处：原手册物理P${e.media_origin_source_page}</p>`:''}<blockquote>${esc(e.excerpt||'此图片对象未提取到紧邻图注。')}</blockquote></div>`;}
+function answerCard(r,version){if(!r)return `<article class="answer-card"><h3>${version}</h3><p class="muted">尚未在${version}查询这个问题。</p></article>`;return `<article class="answer-card ${version===state.active.version?'active':''}"><h3>${version}<span class="tag">${r.status==='answered'?'有来源的回答':'当前资料未提供'}</span></h3><p class="question">${esc(r.question)}</p><div class="answer-text">${esc(r.answer)}</div>${r.citations.map(c=>`<p class="citation">${esc(c.id)} 引文：${esc(c.quote)}</p>`).join('')}<div class="source-mode">${r.live_api?'本次实时调用千问API':'读取此前真实API结果；当前检索实时执行'} · 引文校验通过</div><p class="request-id">请求ID ${esc(r.request_id)}</p><details class="evidence"><summary>展开本次检索证据与PDF来源（${r.evidence.length}项）</summary>${r.evidence.map(evidenceCard).join('')||'<p>当前有效资料中未找到这些字段。</p>'}</details></article>`;}
+function render(){
+ $('activeVersion').textContent=state.active.version;
+ const stages={REVIEW_REQUIRED:'V2已准备，等待确认；查询仍使用V1',READY:'V2已确认，等待发布；查询仍使用V1',PUBLISHED:'V2已发布，查询使用V2'};
+ $('stageStatus').textContent=state.staged?stages[state.staged]||'V2正在准备':'V1已发布，尚未载入V2';
+ $('textCount').textContent=state.text_vectors;$('imageCount').textContent=state.image_vectors;$('nodeCount').textContent=state.source_nodes;
+ $('mode').querySelector('[value="online"]').disabled=!state.api_allowed;
+ if(!state.api_allowed&&$('mode').value==='online')$('mode').value='cached';
+ $('modeHint').textContent=$('mode').value==='online'?'索引向量按内容复用；本次回答会实际调用千问，产生API用量。':'每一步索引与检索实际执行；回答读取与当前证据完全对应的真实API结果。';
+ $('stage').disabled=state.active.version!=='V1'||!!state.staged;
+ $('approve').disabled=state.staged!=='REVIEW_REQUIRED';$('publish').disabled=state.staged!=='READY';
+ $('query').textContent=state.active.version==='V2'?'再次查询 · 使用V2':'查询当前版本 · V1';
+ const preset=$('preset').value,results=state.results.filter(r=>r.preset===preset);
+ $('answers').innerHTML=['V1','V2'].map(v=>answerCard(results.filter(r=>r.version===v).at(-1),v)).join('');
+ $('answerTag').textContent=results.length?`已保留${[...new Set(results.map(r=>r.version))].join(' / ')}结果`:'尚未查询';
+ $('pdfLinks').innerHTML=state.sources.map(s=>`<a href="${esc(s.url)}" target="_blank">打开${s.version}文档 ↗</a>`).join('');
+ $('revisions').innerHTML=state.revisions.map(r=>`<article class="revision-card"><h3>${r.version} ${r.version===state.active.version?'· 当前有效':''}</h3><p class="muted">检查记录说明 · 原手册物理P131 / 摘录P7</p><div class="paragraph">${esc(r.paragraph)}</div><p class="muted">图8-4位置的图片 · 原手册物理P128 / 摘录P6</p><img src="${esc(r.image_url)}" alt="${r.version}的图8-4位置图片"><div class="origin"><span>出现位置 <b>P${r.appearance_page}</b></span><span>照片原始出处 <b>P${r.original_page}</b></span></div><p class="caption">${esc(r.caption)}</p></article>`).join('')+(state.revisions.length===1?'<div class="empty">载入V2后，在此显示新旧文字和图片对照。</div>':'');
+ if(state.reuse){const r=state.reuse;$('reuseTag').textContent='基于本轮实际索引处理';$('reuse').innerHTML=`<div class="reuse-grid"><article class="reuse-card"><h3>文本向量 · 共${r.text_reused+r.text_new}个</h3><b>${r.text_reused}</b> 沿用 <span>／</span> <b>${r.text_new}</b> 更新<p>检查记录正文与替图图注发生变化。</p></article><article class="reuse-card"><h3>图片向量 · 共${r.image_reused+r.image_new}个</h3><b>${r.image_reused}</b> 沿用 <span>／</span> <b>${r.image_new}</b> 更新<p>仅重新处理图8-4位置的替换图片。</p></article></div><div class="dependency"><p>这次修改影响了哪些后续内容</p><div><span>P131检查记录段落</span><i>→</i><span>文字索引与文本向量</span><i>→</i><span>检索证据与回答</span></div><div><span>P128替换图片</span><i>→</i><span>像素依赖与图片向量</span><i>→</i><span>图片检索</span></div><div><span>P128新图注</span><i>→</i><span>文字索引与文本向量</span><i>→</i><span>当前图注和来源</span></div><p>仍会解析完整PDF；复用发生在后续索引与模型加工阶段。</p></div><details class="changes"><summary>展开实际变化的内容节点（${state.changes.length}项）</summary><ul>${state.changes.map(c=>`<li>${esc(c.node_id)} · ${esc(c.kind)} · ${esc(c.change)}</li>`).join('')}</ul></details>`;}
+ else{$('reuseTag').textContent='等待准备V2';$('reuse').innerHTML='<div class="empty compact">点击“载入V2并准备索引”后，展示本次实际处理统计。</div>';}
+ const images=state.results.filter(r=>r.preset==='image');$('imagePanel').hidden=!images.length;
+ $('imageAnswers').innerHTML=['V1','V2'].map(v=>answerCard(images.filter(r=>r.version===v).at(-1),v)).join('');
+ $('events').innerHTML=state.events.map(e=>`<li><time>${new Date(e.time).toLocaleTimeString('zh-CN',{hour12:false})}</time> ${esc(e.action)}${e.detail?.version?` · ${esc(e.detail.version)}`:''}${e.detail?.mode?` · ${e.detail.mode==='online'?'在线调用':'已有真实结果'}`:''}</li>`).join('');
+ $('session').textContent=state.session;
+}
+const messages={reset:'正在创建独立演示记录并解析V1…',stage:'正在解析V2、比较变化并更新受影响的索引…',approve:'正在检查索引与依赖，并确认V2更新…',publish:'正在切换到已确认的V2版本…',query:'正在查询当前知识，并获取对应的千问回答…',image_query:'正在检索当前图片，读取图注并生成来源说明…'};
+async function action(name){if(busy)return;busy=true;$('error').hidden=true;$('busy').textContent=messages[name];document.body.classList.add('waiting');try{const response=await fetch('/api/action',{method:'POST',headers:{'Content-Type':'application/json','X-Demo-Token':state.token},body:JSON.stringify({action:name,preset:$('preset').value,mode:$('mode').value})});const data=await response.json();if(!response.ok)throw Error(data.error);state=data;render();if(name==='query')$('answers').scrollIntoView({behavior:'smooth',block:'center'});if(name==='stage')$('reuse').scrollIntoView({behavior:'smooth',block:'center'});if(name==='image_query')$('imagePanel').scrollIntoView({behavior:'smooth',block:'start'});}catch(error){$('error').textContent='操作未完成：'+error.message;$('error').hidden=false;$('error').scrollIntoView({behavior:'smooth',block:'center'});}finally{busy=false;$('busy').textContent='';document.body.classList.remove('waiting');}}
+for(const [id,name] of Object.entries({reset:'reset',query:'query',stage:'stage',approve:'approve',publish:'publish',imageQuery:'image_query'}))$(id).addEventListener('click',()=>action(name));
+$('preset').addEventListener('change',()=>state&&render());$('mode').addEventListener('change',()=>state&&render());
+fetch('/api/state').then(r=>r.json()).then(data=>{state=data;render();}).catch(error=>{$('error').textContent='无法连接本地服务：'+error.message;$('error').hidden=false;});

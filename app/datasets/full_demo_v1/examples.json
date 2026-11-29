@@ -1,0 +1,49 @@
+{
+  "notice": "全部为公开资料的格式转换或明确标注的软件模拟记录，无现场数据。",
+  "samples": [
+    {
+      "id": "word1",
+      "file": "软件演示记录_W1.docx",
+      "document_id": "DEMO-WORD",
+      "title": "演示 Word · 检查记录与来源",
+      "device": "crane",
+      "category": "report",
+      "jurisdiction": "DEMO"
+    },
+    {
+      "id": "word2",
+      "file": "软件演示记录_W2_移动与插入.docx",
+      "document_id": "DEMO-WORD",
+      "title": "演示 Word · 检查记录与来源",
+      "device": "crane",
+      "category": "report",
+      "jurisdiction": "DEMO"
+    },
+    {
+      "id": "excel",
+      "file": "模拟检查记录.xlsx",
+      "document_id": "DEMO-EXCEL",
+      "title": "演示 Excel · 表头、单位与合并单元格",
+      "device": "crane",
+      "category": "report",
+      "jurisdiction": "DEMO"
+    },
+    {
+      "id": "scan",
+      "file": "公开指南扫描件.pdf",
+      "document_id": "DEMO-SCAN",
+      "title": "扫描 PDF · HSE 公开指南第 5 页",
+      "device": "lifting",
+      "category": "guide",
+      "jurisdiction": "UK"
+    }
+  ],
+  "image_query": "钢丝绳查询样例.png",
+  "image_source": "工程已有的受控替图样例；不作为现场未知图片准确率测试",
+  "queries": [
+    "检查记录需要保存多久？",
+    "模拟记录有哪些字段，表格中的读数单位是什么？",
+    "Does thorough examination replace maintenance?",
+    "钢丝绳润滑有哪些作用？"
+  ]
+}

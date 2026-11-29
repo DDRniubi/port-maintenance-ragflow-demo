@@ -1,0 +1,78 @@
+{
+  "title": "Wire Rope for Civil Works Structures",
+  "publisher": "U.S. Army Corps of Engineers",
+  "publication": "EM 1110-2-3200",
+  "date": "2016-11-29",
+  "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-3200.pdf",
+  "full_source_sha256": "0fc3c621a60bc402ca34780b46f6d529fc2bba88c075e725d9997389f12b44d2",
+  "full_source_pages": 238,
+  "selected_source_pages": [
+    105,
+    121,
+    124,
+    126,
+    128,
+    131,
+    134,
+    136,
+    211
+  ],
+  "source_excerpt": "source/原手册选页_未修改.pdf",
+  "source_excerpt_sha256": "33ebf362a6b93d9fab58ad80ec9b73e79677076917297f3aa03ef6edfcdd8968",
+  "page_mapping": [
+    {
+      "package_pdf_page": 2,
+      "source_pdf_page": 105,
+      "source_printed_page": "6-3",
+      "topic": "钢丝绳材料费用表"
+    },
+    {
+      "package_pdf_page": 3,
+      "source_pdf_page": 121,
+      "source_printed_page": "8-1",
+      "topic": "第8章 检查与维护"
+    },
+    {
+      "package_pdf_page": 4,
+      "source_pdf_page": 124,
+      "source_printed_page": "8-4",
+      "topic": "断丝类别与图8-2"
+    },
+    {
+      "package_pdf_page": 5,
+      "source_pdf_page": 126,
+      "source_printed_page": "8-6",
+      "topic": "直径测量与磨损检查"
+    },
+    {
+      "package_pdf_page": 6,
+      "source_pdf_page": 128,
+      "source_printed_page": "8-8",
+      "topic": "断丝说明与图8-4"
+    },
+    {
+      "package_pdf_page": 7,
+      "source_pdf_page": 131,
+      "source_printed_page": "8-11",
+      "topic": "检查记录与无损检测"
+    },
+    {
+      "package_pdf_page": 8,
+      "source_pdf_page": 134,
+      "source_printed_page": "8-14",
+      "topic": "滑轮绳槽示意图"
+    },
+    {
+      "package_pdf_page": 9,
+      "source_pdf_page": 136,
+      "source_printed_page": "8-16",
+      "topic": "润滑说明"
+    },
+    {
+      "package_pdf_page": 10,
+      "source_pdf_page": 211,
+      "source_printed_page": "E-1",
+      "topic": "附录E 检查记录表"
+    }
+  ]
+}

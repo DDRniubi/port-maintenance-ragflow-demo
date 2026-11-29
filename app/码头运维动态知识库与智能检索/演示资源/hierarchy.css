@@ -1,0 +1,30 @@
+.hierarchy-section { scroll-margin-top:90px; }
+.hier-layout { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:24px;align-items:start; }
+.hier-filters { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px; }
+.hierarchy-section p { font-size:16px;line-height:1.8; }
+.hierarchy-section .subtle { font-size:14px; }
+.hierarchy-section input[type=number],#feedback-form input[type=text],#feedback-form select { width:100%;border:1px solid #bccfd2;border-radius:4px;background:white;color:var(--ink);padding:9px 12px;font:16px/1.8 "Microsoft YaHei",sans-serif; }
+.hierarchy-section .hier-check { display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:400; }
+.hier-documents label { display:flex;align-items:flex-start;gap:10px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px; }
+.hier-documents small { display:block;font-size:13px;font-weight:400;overflow-wrap:anywhere; }
+.hier-documents a { display:block;margin-top:6px; }
+.hier-stages { display:grid;gap:10px;list-style:none;margin:20px 0;padding:0; }
+.hier-stages li { background:#f1f7f6;padding:14px 16px;display:flex;justify-content:space-between;gap:20px;font-size:15px; }
+.hier-stage-detail { overflow-wrap:anywhere; }
+.hier-stage-detail td,.hier-stage-detail th { font-size:14px;vertical-align:top; }
+.hier-evidence { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0; }
+.hier-hit { padding:24px;min-width:0; }
+.hier-hit h3 { font-size:18px;line-height:1.5; }
+.hier-hit blockquote { margin:16px 0;padding:12px 16px;background:#f5f8f8;border-left:3px solid #7ca6a7;font-size:15px;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto; }
+.hier-hit img { max-height:260px;max-width:100%;object-fit:contain; }
+.hier-hit .hier-meta { font-size:14px;overflow-wrap:anywhere; }
+.hier-answer { margin:24px 0; }
+.hier-empty { font-size:16px;line-height:1.8;color:var(--muted); }
+#hier-rules td,#hier-evaluation td { font-size:14px; }
+.hier-pass { color:#18744f;font-weight:600; }
+.hier-fail { color:#b13727;font-weight:600; }
+.hier-result-answer { white-space:pre-wrap;font-size:16px;line-height:1.9; }
+.hierarchy-section input[type=checkbox] { flex-shrink:0;margin-top:5px; }
+.topbar nav { flex-wrap:wrap; }
+@media(max-width:950px) { .hier-layout,.hier-evidence { grid-template-columns:1fr; } }
+@media(max-width:560px) { .hier-filters { grid-template-columns:1fr; }.hier-hit { padding:20px; } }

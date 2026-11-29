@@ -1,0 +1,2253 @@
+{
+  "schema": "public-multidocument-v1",
+  "built_at": "2026-11-19T08:19:11.971169+00:00",
+  "documents": [
+    {
+      "id": "OSHA-1917-45",
+      "file": "osha_1917_45_2025.pdf",
+      "title": "OSHA 1917.45 — 港口起重机与吊杆",
+      "publisher": "美国 OSHA / GovInfo",
+      "edition": "2025",
+      "device": "crane",
+      "category": "regulation",
+      "jurisdiction": "US",
+      "section": "1917.45",
+      "topics": "起重机 吊杆 钢丝绳 检查 月检 记录 载荷 crane derrick wire rope inspection monthly records rated load",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol7/pdf/CFR-2025-title29-vol7-sec1917-45.pdf",
+      "path": "datasets/hierarchical_retrieval_v1/sources/osha_1917_45_2025.pdf",
+      "sha256": "df2c7fcd21b5d70a0f09e4a835519dfde48027418d88f2c5f0d614b0749e3236",
+      "revision": 1,
+      "status": "ACTIVE",
+      "nodes": [
+        {
+          "id": "OSHA-1917-45:fe7f89cd76f32e",
+          "text": "§1917.45 Cranes and derricks (See also §1917.50).",
+          "page": 1,
+          "bbox": [
+            312.0,
+            293.64,
+            480.04,
+            309.64
+          ],
+          "section": "OSHA 1917.45 — 港口起重机与吊杆",
+          "kind": "text",
+          "source_hash": "9332a57751ad964f2a7b4fbac4b31a4a1aaf325b4cedd6e6c0b69a57a293fe22"
+        },
+        {
+          "id": "OSHA-1917-45:207ac6b80a940c",
+          "text": "(a) Coverage. (1) This section applies to every kind of crane and derrick and to any other type of equipment performing the functions of a crane or derrick except as noted in paragraph (a)(2) of this section.",
+          "page": 1,
+          "bbox": [
+            312.00000000000006,
+            313.016,
+            480.0720000000001,
+            366.016
+          ],
+          "section": "(a) Coverage. (1) This section applies",
+          "kind": "text",
+          "source_hash": "ab0094f3e4b714cae5e2a54f7decd2c878a271ab89768609614201ea50ed26c9"
+        },
+        {
+          "id": "OSHA-1917-45:2f54930d34662f",
+          "text": "(2) This section does not apply to small industrial truck-type cranes, container handling top-loaders and sideloaders, chain hoists, and mobile straddle-type cranes incapable of straddling two or more intermodal containers (16 feet (4.88 m) in width).",
+          "page": 1,
+          "bbox": [
+            312.00000000000006,
+            366.81600000000003,
+            480.0880000000001,
+            428.81600000000003
+          ],
+          "section": "(2) This section does not apply to",
+          "kind": "text",
+          "source_hash": "c9cc36d83ee043c0e79097f12ae67677f4f3107930bc9a191b61eb96098ffb81"
+        },
+        {
+          "id": "OSHA-1917-45:71a208b2dce686",
+          "text": "(b) Ratings. (1) Except for bridge cranes covered by paragraph (g) of this section, cranes and derricks having ratings that vary with boom length, radius (outreach) or other variables shall have a durable rating chart visible to the operator, covering the complete range of the manufacturer’s (or design) capacity ratings. The rating chart shall include all operating radii (outreach) for all permissible boom lengths and jib lengths as applicable, with and without outriggers, and alternate ratings for optional equipment affecting such ratings. Precautions or warnings specified by the owner or manufacturer shall be included along with the chart.",
+          "page": 1,
+          "bbox": [
+            312.00000000000006,
+            429.61600000000004,
+            480.08000000000004,
+            581.616
+          ],
+          "section": "(b) Ratings. (1) Except for bridge",
+          "kind": "text",
+          "source_hash": "86e891c11859dac0b18049abe3982e2a929485af46c4c23013e44d32993965da"
+        },
+        {
+          "id": "OSHA-1917-45:ac873625aff502",
+          "text": "(2) The manufacturer’s (or design) rated loads for the conditions of use shall not be exceeded.",
+          "page": 1,
+          "bbox": [
+            312.00000000000006,
+            582.416,
+            480.03200000000004,
+            608.416
+          ],
+          "section": "(2) The manufacturer’s (or design)",
+          "kind": "text",
+          "source_hash": "35ed40c1deb61ed9884ff2decf9b40a89a1fe35866590b8a3b2219caca6fabc8"
+        },
+        {
+          "id": "OSHA-1917-45:b789fdbbbd5d6f",
+          "text": "(3) Designated working loads shall not be increased beyond the manufacturer’s ratings or original design limitations unless such increase receives the manufacturer’s approval. When the manufacturer’s services are not available or where the equipment is of foreign manufacture, engineering design analysis shall be performed or approved by a person accredited for certificating the equipment under part 1919 of this 44",
+          "page": 1,
+          "bbox": [
+            306.0,
+            609.2160000000001,
+            480.0640000000001,
+            727.52
+          ],
+          "section": "(3) Designated working loads shall",
+          "kind": "text",
+          "source_hash": "7ba12d2498f4831f5223250bdb425b61c43b49037633b78795ed4e3545ba67b3"
+        },
+        {
+          "id": "OSHA-1917-45:8558639e008cd7",
+          "text": "Occupational Safety and Health Admin. chapter. Engineering design analysis shall be performed by a registered professional engineer competent in the field of cranes and derricks. Any structural changes necessitated by the change in rating shall be carried out.",
+          "page": 2,
+          "bbox": [
+            132.0,
+            158.66499999999996,
+            306.0,
+            230.216
+          ],
+          "section": "(3) Designated working loads shall",
+          "kind": "text",
+          "source_hash": "f5eaa01f45f81eaa983f36febfa018a361a6fdba57c5df529959bbb90c12f67f"
+        },
+        {
+          "id": "OSHA-1917-45:517900fedf4fbe",
+          "text": "(c) Radius indicator. When the rated load varies with the boom radius, the crane or derrick shall be fitted with a boom angle or radius indicator visible to the operator.",
+          "page": 2,
+          "bbox": [
+            132.00079999999997,
+            231.216,
+            300.0568,
+            275.216
+          ],
+          "section": "(c) Radius indicator. When the rated",
+          "kind": "text",
+          "source_hash": "f19561b89a62f9464d48c98a8eea50a6f6a1dc7768c52fcdbebe2e9a1c754e72"
+        },
+        {
+          "id": "OSHA-1917-45:4fed25b2c0ad4d",
+          "text": "(d) Prohibited usage. (1) Equipment shall not be used in a manner that exerts sideloading stresses upon the crane or derrick boom.",
+          "page": 2,
+          "bbox": [
+            132.00159999999997,
+            276.216,
+            300.06399999999996,
+            311.216
+          ],
+          "section": "(d) Prohibited usage. (1) Equipment",
+          "kind": "text",
+          "source_hash": "05818d64e43b65c5b3e1f0bc157e2ca5bb6ec3dc9cc45ae403b8f0a6dace19b0"
+        },
+        {
+          "id": "OSHA-1917-45:7be9246e0ab2ae",
+          "text": "(2) No crane or derrick having a visible or known defect that affects safe operation shall be used.",
+          "page": 2,
+          "bbox": [
+            132.00159999999997,
+            312.216,
+            299.9776,
+            338.216
+          ],
+          "section": "(2) No crane or derrick having a visi-",
+          "kind": "text",
+          "source_hash": "a420a71842c4c09a00b80a37706a361284b0a872ce0ab816232c969100da7f3c"
+        },
+        {
+          "id": "OSHA-1917-45:1db91095276a8c",
+          "text": "(e) Protective devices. (1) When exposed moving parts such as gears, chains and chain sprockets present a hazard to employees during crane and derrick operations, those parts shall be securely guarded.",
+          "page": 2,
+          "bbox": [
+            132.00239999999997,
+            339.216,
+            300.0184,
+            392.216
+          ],
+          "section": "(e) Protective devices. (1) When ex-",
+          "kind": "text",
+          "source_hash": "a24f7b24e807e6c0c7ae6f698cababe79375f9bab86fbc3db91bfb8dd1158e1d"
+        },
+        {
+          "id": "OSHA-1917-45:b1a1438e9f83b7",
+          "text": "(2) Crane hooks shall be latched or otherwise secured to prevent accidental load disengagement.",
+          "page": 2,
+          "bbox": [
+            132.00239999999997,
+            393.216,
+            300.0104,
+            419.216
+          ],
+          "section": "(2) Crane hooks shall be latched or",
+          "kind": "text",
+          "source_hash": "2339331277b91025fa5bb9ec49c7bb9c4343195ce52f01f2391eec07898aeba7"
+        },
+        {
+          "id": "OSHA-1917-45:0439b8176c4c09",
+          "text": "(f) General—(1) Operating controls. (i) Crane and derrick operating controls shall be clearly marked, or a chart indicating their function shall be posted at the operator’s position.",
+          "page": 2,
+          "bbox": [
+            132.00239999999994,
+            420.216,
+            300.03999999999996,
+            464.216
+          ],
+          "section": "(f) General—(1) Operating controls. (i)",
+          "kind": "text",
+          "source_hash": "e137c5d44e6fcb59a4009aa0a4d48a14b498f2313e29f11d39dce1c505a8b492"
+        },
+        {
+          "id": "OSHA-1917-45:e08fc24884d96e",
+          "text": "(ii) After October 3, 1984, overhead bridge and container gantry crane operating control levers shall be self-centering so that they will automatically move to the ‘‘off’’ position when the operator releases the control.",
+          "page": 2,
+          "bbox": [
+            132.00239999999994,
+            465.216,
+            300.07839999999993,
+            518.216
+          ],
+          "section": "(ii) After October 3, 1984, overhead",
+          "kind": "text",
+          "source_hash": "d4001185d8b4e139533a125b6f5d70278d518506266b0155d28447af3765b9ce"
+        },
+        {
+          "id": "OSHA-1917-45:cf953bc2f38506",
+          "text": "(2) Booms. Cranes with elevatable booms and without operable automatic limiting devices shall be provided with boom stops if boom elevation can exceed maximum design angles from the horizontal.",
+          "page": 2,
+          "bbox": [
+            132.00239999999994,
+            519.216,
+            300.0496,
+            572.216
+          ],
+          "section": "(2) Booms. Cranes with elevatable",
+          "kind": "text",
+          "source_hash": "bf1b2eb68319ae1746a3a2951cdd2685b7256c6cca6bb40722b86dafcb113365"
+        },
+        {
+          "id": "OSHA-1917-45:6dbc510fa90bac",
+          "text": "(3) Foot pedals. Foot pedals shall have a non-skid surface.",
+          "page": 2,
+          "bbox": [
+            132.00239999999994,
+            573.216,
+            299.9936,
+            590.216
+          ],
+          "section": "(3) Foot pedals. Foot pedals shall have",
+          "kind": "text",
+          "source_hash": "6234ecd76a8e704ce2178a6fef1f1cf2ee3d432ae0910853363bfdb80a528268"
+        },
+        {
+          "id": "OSHA-1917-45:85637851a6ee3e",
+          "text": "(4) Access. Ladders, stairways, stanchions, grab irons, foot steps or equivalent means shall be provided as necessary to ensure safe access to footwalks, cab platforms, the cab and any portion of the superstructure which employees must reach.",
+          "page": 2,
+          "bbox": [
+            132.00239999999994,
+            591.216,
+            300.04240000000004,
+            653.216
+          ],
+          "section": "(4) Access. Ladders, stairways, stan-",
+          "kind": "text",
+          "source_hash": "3971ed012da879e5537fc804b2dcd79af84450a68027aa44effaa61eb5fbfcc9"
+        },
+        {
+          "id": "OSHA-1917-45:79f5bfffd45424",
+          "text": "(i) Footwalks shall be of rigid construction, and shall be capable of supporting a load of 100 pounds (4.79 kPa) per square foot.",
+          "page": 2,
+          "bbox": [
+            132.00239999999994,
+            654.216,
+            300.05039999999997,
+            689.216
+          ],
+          "section": "(i) Footwalks shall be of rigid con-",
+          "kind": "text",
+          "source_hash": "9faf57c94b544a9a2e2f39919eb33179d0d67bc3299d1a797bab835167bf1b7c"
+        },
+        {
+          "id": "OSHA-1917-45:7778bc1643f668",
+          "text": "(ii) If more than 20 feet (6.1 m) in height, vertical ladders shall comply 24",
+          "page": 2,
+          "bbox": [
+            132.00239999999994,
+            690.216,
+            306.0,
+            727.52
+          ],
+          "section": "(ii) If more than 20 feet (6.1 m) in",
+          "kind": "text",
+          "source_hash": "ce8cd1a402c19ae32bf9eb298c86e8399712113003fafe60cdf7a44941563231"
+        },
+        {
+          "id": "OSHA-1917-45:5e1101c6e0e1e3",
+          "text": "., Labor §1917.45 with §1917.118 (d), (e)(1), (e)(2)(iii), and",
+          "page": 2,
+          "bbox": [
+            306.0,
+            158.66499999999996,
+            479.9985000000002,
+            185.216
+          ],
+          "section": "(ii) If more than 20 feet (6.1 m) in",
+          "kind": "text",
+          "source_hash": "4a839d5fca4b1938d4ad9fa8be329a73163079cf2b47f88c7903347f3179893a"
+        },
+        {
+          "id": "OSHA-1917-45:965851897a2132",
+          "text": "(iii) Stairways on cranes shall be equipped with rigid handrails meeting the requirements of §1917.112(e).",
+          "page": 2,
+          "bbox": [
+            312.00239999999997,
+            195.216,
+            480.03839999999997,
+            221.216
+          ],
+          "section": "(iii) Stairways on cranes shall be",
+          "kind": "text",
+          "source_hash": "9eb89dff0f951dc9eae0a766538a8b2f0219a984cf218e98abe5de8938588d2a"
+        },
+        {
+          "id": "OSHA-1917-45:8bd6cb62604573",
+          "text": "(iv) If the top of a ladder or stairway or any position thereof is located where a moving part of a crane, such as a revolving house, could strike an employee ascending or descending the ladder or stairway, a prominent warning sign shall be posted at the foot of the ladder or stairway. A system of communication (such as a buzzer or bell) shall be established and maintained between the foot of the ladder or stairway and the operator’s cab.",
+          "page": 2,
+          "bbox": [
+            312.00239999999997,
+            222.216,
+            480.0624,
+            329.216
+          ],
+          "section": "(iv) If the top of a ladder or stairway",
+          "kind": "text",
+          "source_hash": "266fc756be8e7898d9270e46030b5a043727c8329349dc8c6895f16493bc86e8"
+        },
+        {
+          "id": "OSHA-1917-45:f02d42c7656742",
+          "text": "(5) Operator’s station. (i) The cab, controls and mechanism of the equipment shall be so arranged that the operator has a clear view of the load or signalman, when one is used. Cab glass, when used, shall be safety plate glass or equivalent. Cranes with missing, broken, cracked, scratched, or dirty glass (or equivalent) that impairs operator visibility shall not be used. Clothing, tools and equipment shall be stored so as not to interfere with access, operation, and the operator’s view.",
+          "page": 2,
+          "bbox": [
+            312.0032,
+            330.216,
+            480.0792,
+            446.216
+          ],
+          "section": "(5) Operator’s station. (i) The cab, con-",
+          "kind": "text",
+          "source_hash": "29bf1bc29a77b928a14825a431153cc3368068b722009d09d252d36689e35590"
+        },
+        {
+          "id": "OSHA-1917-45:d1b5bae969f16f",
+          "text": "(ii) A seat (lap) belt, meeting the requirements of 49 CFR 571.208–210 for a Type 1 seat belt assembly, shall be installed on the operator’s seat of high speed container gantry cranes where the seat trolleys.",
+          "page": 2,
+          "bbox": [
+            312.0032,
+            447.216,
+            480.0952,
+            500.216
+          ],
+          "section": "(ii) A seat (lap) belt, meeting the re-",
+          "kind": "text",
+          "source_hash": "9137324159bd9e66557e0d1259650745a050a3f38a1973222da60c70cc844501"
+        },
+        {
+          "id": "OSHA-1917-45:96fc05ebccfb22",
+          "text": "(6) Counterweights or ballast. Cranes shall be operated only with the specified type and amount of ballast or counterweights. Ballast or counterweight shall be located and secured only as provided in the manufacturer’s or design specifications, which shall be available.",
+          "page": 2,
+          "bbox": [
+            312.0032,
+            501.216,
+            480.08320000000003,
+            572.216
+          ],
+          "section": "(6) Counterweights or ballast. Cranes",
+          "kind": "text",
+          "source_hash": "cf4d22dd815f4d772dee8bcff0ae501d7784a3b6ac3622f4e5b4f59a370b3149"
+        },
+        {
+          "id": "OSHA-1917-45:1bf1793cb54f83",
+          "text": "(7) Outriggers. Outriggers shall be used according to the manufacturers’ specifications or design data, which shall be available. Floats, when used, shall be securely attached to the outriggers. Wood blocks or other support shall be of sufficient size to support the outrigger, free of defects that may affect safety and of sufficient width and length to prevent the crane from shifting or toppling under load.",
+          "page": 2,
+          "bbox": [
+            312.0032,
+            573.216,
+            480.06720000000007,
+            671.216
+          ],
+          "section": "(7) Outriggers. Outriggers shall be",
+          "kind": "text",
+          "source_hash": "266e956d78237c9b58c26945b7e9881ef8bbca8cd5f8dd23e179edd0fa0d80e0"
+        },
+        {
+          "id": "OSHA-1917-45:b7acff9a69ceb3",
+          "text": "(8) Exhaust gases. Engine exhaust gases shall be discharged away from the normal position of crane operating personnel. 45",
+          "page": 2,
+          "bbox": [
+            306.0,
+            672.216,
+            480.05920000000003,
+            727.52
+          ],
+          "section": "(8) Exhaust gases. Engine exhaust",
+          "kind": "text",
+          "source_hash": "076d86ff2128e487c503a0050edc6bf89d5515442e1eaeaacf2198a560eebe56"
+        },
+        {
+          "id": "OSHA-1917-45:4a8a179e02be69",
+          "text": "(9) Electrical equipment shall be so located or enclosed that live parts will not be exposed to accidental contact. Designated persons may work on energized equipment only if necessary during inspection, maintenance, or repair.",
+          "page": 3,
+          "bbox": [
+            132.0,
+            177.216,
+            300.0559999999999,
+            230.216
+          ],
+          "section": "(9) Electrical equipment shall be so",
+          "kind": "text",
+          "source_hash": "4ae55a9d8784c91a9b45fa4cc9b5800da261c41326cdfd46ac5d560eded7c62a"
+        },
+        {
+          "id": "OSHA-1917-45:02e384884ecf23",
+          "text": "(10) Fire extinguisher. (i) At least one portable fire extinguisher of at least 5– BC rating or equivalent shall be accessible in the cab of the crane or derrick.",
+          "page": 3,
+          "bbox": [
+            132.0008,
+            231.216,
+            300.0408,
+            266.216
+          ],
+          "section": "(10) Fire extinguisher. (i) At least one",
+          "kind": "text",
+          "source_hash": "6887b78b9a0839da9236a5b1e4f0da0f8b9ee5bb7c4bfa81ac41794542768b04"
+        },
+        {
+          "id": "OSHA-1917-45:f3cc4fb819cb69",
+          "text": "(ii) No portable fire extinguisher using carbon tetrachloride or chlorobromomethane extinguishing agents shall be used.",
+          "page": 3,
+          "bbox": [
+            132.0008,
+            267.216,
+            300.05680000000007,
+            302.216
+          ],
+          "section": "(ii) No portable fire extinguisher",
+          "kind": "text",
+          "source_hash": "a5a873714059aff2f01deff73da6d2bbc147f50ac22225f3a03bd2dabdb00438"
+        },
+        {
+          "id": "OSHA-1917-45:e67d0f9c8f1ea6",
+          "text": "(11) Rope on drums. At least three full turns of rope shall remain on ungrooved drums, and two turns on grooved drums, under all operating conditions. Wire rope shall be secured to drums by clamps, U-bolts, shackles or equivalent means. Fiber rope fastenings are prohibited.",
+          "page": 3,
+          "bbox": [
+            132.0016,
+            303.216,
+            300.0856,
+            374.216
+          ],
+          "section": "(11) Rope on drums. At least three full",
+          "kind": "text",
+          "source_hash": "fc6f285bd83a99f75ccd799c3e448435caf97bcc6b7761568f4cf15cf1438e4f"
+        },
+        {
+          "id": "OSHA-1917-45:36477fdaf2abf6",
+          "text": "(12) Assembly or disassembly of boom sections. Mobile crane booms being assembled or disassembled on the ground with or without the support of the boom harness shall be blocked to prevent dropping of the boom or boom sections.",
+          "page": 3,
+          "bbox": [
+            132.0016,
+            375.216,
+            300.06960000000004,
+            437.216
+          ],
+          "section": "(12) Assembly or disassembly of boom",
+          "kind": "text",
+          "source_hash": "0d5ee3f89ba2e5b8fae7d578732175ed465ecd1416073a2539665d981b4542f0"
+        },
+        {
+          "id": "OSHA-1917-45:a7a27ce775756a",
+          "text": "(13) Brakes. (i) Each independent hoisting unit of a crane shall be equipped with at least one holding brake, applied directly to the motor shaft or gear train.",
+          "page": 3,
+          "bbox": [
+            132.0016,
+            438.216,
+            300.0216,
+            482.216
+          ],
+          "section": "(13) Brakes. (i) Each independent",
+          "kind": "text",
+          "source_hash": "b4b610fde3c4a861a669ce5b1a07487c17108aeca72798f5b4a2d925f66b2915"
+        },
+        {
+          "id": "OSHA-1917-45:ecd22449c34aeb",
+          "text": "(ii) Each independent hoisting unit of a crane, except worm geared hoists, the angle of whose worm is such as to prevent the load from accelerating in the lowering direction, shall, in addition to a holding brake, be equipped with a controlled braking means to control lowering speeds.",
+          "page": 3,
+          "bbox": [
+            132.0016,
+            483.216,
+            300.0416,
+            554.216
+          ],
+          "section": "(ii) Each independent hoisting unit of",
+          "kind": "text",
+          "source_hash": "8f266cfd84cb462885a7ffb75a2fcf0a826693372b48cc558a5ba23f3b3cce7b"
+        },
+        {
+          "id": "OSHA-1917-45:8e028db1c73046",
+          "text": "(iii) Holding brakes for hoist units shall have not less than the following percentage of the rated load hoisting torque at the point where the brake is applied: (A) 125 percent when used with an other than mechanically controlled braking means; or (B) 100 percent when used with a mechanically-controlled braking means. (C) 100 percent when two holding brakes are provided.",
+          "page": 3,
+          "bbox": [
+            132.0016,
+            555.216,
+            300.0655999999999,
+            662.216
+          ],
+          "section": "(iii) Holding brakes for hoist units",
+          "kind": "text",
+          "source_hash": "463257c89c00690fbe18d2160c3f23ebfc6aae73cf53e8e9bf1d2c04d07f8dfb"
+        },
+        {
+          "id": "OSHA-1917-45:54e0b1088d24dd",
+          "text": "(iv) All power control braking means shall be capable of maintaining safe lowering speeds of rated loads.",
+          "page": 3,
+          "bbox": [
+            132.0016,
+            663.216,
+            300.0376,
+            689.216
+          ],
+          "section": "(iv) All power control braking means",
+          "kind": "text",
+          "source_hash": "8bbd83b5725706811ec01f546599e475530e796fd03f41e830b4fd88dc99b9c7"
+        },
+        {
+          "id": "OSHA-1917-45:9452119a464fa2",
+          "text": "(g) Rail-mounted cranes (excluding locomotive types). (1) For the purposes of 24",
+          "page": 3,
+          "bbox": [
+            132.0016,
+            690.216,
+            306.0,
+            727.52
+          ],
+          "section": "(g) Rail-mounted cranes (excluding lo-",
+          "kind": "text",
+          "source_hash": "2b903f6e8a4961558858cd5f386bce4ab2e5ef2225b1caa11da09d96bb847483"
+        },
+        {
+          "id": "OSHA-1917-45:81972fbef9a5b6",
+          "text": "29 CFR Ch. XVII (7–1–25 Edition) this section, rail-mounted cranes include bridge cranes and portal cranes.",
+          "page": 3,
+          "bbox": [
+            312.0016,
+            158.66499999999996,
+            480.07360000000006,
+            194.216
+          ],
+          "section": "(g) Rail-mounted cranes (excluding lo-",
+          "kind": "text",
+          "source_hash": "71c0338df572cf0aeabfc7915c50c372499c3660b2bda46800d5023f47d8cfb3"
+        },
+        {
+          "id": "OSHA-1917-45:476dab9f8b898e",
+          "text": "(2) Rated load marking. The rated loads of bridge cranes shall be plainly marked on each side of the crane and in the cab. If there is more than one hoisting unit, each hoist shall have its rated load marked on it or on its load block. Marking shall be legible from the ground level.",
+          "page": 3,
+          "bbox": [
+            312.0016,
+            195.216,
+            480.0256,
+            266.216
+          ],
+          "section": "(2) Rated load marking. The rated",
+          "kind": "text",
+          "source_hash": "55125c8de07dd8acacee15d13d002974fa0f71e469a3579b15b2e2a89692f745"
+        },
+        {
+          "id": "OSHA-1917-45:42a9e76198f2a7",
+          "text": "(3) Wind-indicating devices. (i) After October 3, 1983, each rail-mounted bridge and portal crane located outside of an enclosed structure shall be fitted with an operable wind-indicating device.",
+          "page": 3,
+          "bbox": [
+            312.0016,
+            267.216,
+            480.0816,
+            320.216
+          ],
+          "section": "(3) Wind-indicating devices. (i) After",
+          "kind": "text",
+          "source_hash": "df85fcbaac1351f5ea2c72727393779431b6e6d5bc0093ec6d6529e6a605f87e"
+        },
+        {
+          "id": "OSHA-1917-45:4b7d0096855eab",
+          "text": "(ii) The wind indicating device shall provide a visible or audible warning to alert the operator of high wind conditions. That warning shall be transmitted whenever the following circumstances are present: (A) When wind velocity reaches the warning speed, not exceeding the crane manufacturer’s recommendations; and (B) When wind velocity reaches the shutdown speed, not exceeding the crane manufacturer’s recommendations, at which work is to be stopped and the crane secured.",
+          "page": 3,
+          "bbox": [
+            312.0016,
+            321.216,
+            480.0736,
+            446.216
+          ],
+          "section": "(ii) The wind indicating device shall",
+          "kind": "text",
+          "source_hash": "7532fbc4704534107d66581ddbfa9dd10445a529410c4fa83661680f931ad9f0"
+        },
+        {
+          "id": "OSHA-1917-45:66f3bd4ac9d62f",
+          "text": "(iii) Instructions. The employer shall post operating instructions for high wind conditions in the operator’s cab of each crane. Operators shall be directed to comply with these instructions. The instructions shall include procedures for responding to high wind alerts and for any coordination necessary with other cranes.",
+          "page": 3,
+          "bbox": [
+            312.00159999999994,
+            447.216,
+            480.0895999999999,
+            527.216
+          ],
+          "section": "(iii) Instructions. The employer shall",
+          "kind": "text",
+          "source_hash": "7c0e866befa13b1c06eb1739879ee033357554edc320895984ab1e065aa3edc9"
+        },
+        {
+          "id": "OSHA-1917-45:4bfd6db45f4dfd",
+          "text": "(4) Securing of cranes in high winds. (i) When the wind reaches the crane’s warning speed: (A) Gantry travel shall be stopped; and (B) The crane shall be readied for shutdown.",
+          "page": 3,
+          "bbox": [
+            312.00159999999994,
+            528.216,
+            480.05359999999996,
+            590.216
+          ],
+          "section": "(4) Securing of cranes in high winds. (i)",
+          "kind": "text",
+          "source_hash": "6c8ca2086544903fcc20b25a1f15570a2bed29c1abd31dfe6d7237d74875ef8d"
+        },
+        {
+          "id": "OSHA-1917-45:f0cb44a0721571",
+          "text": "(ii) When the wind reaches the crane’s shutdown speed: (A) Any portion of the crane spanning or partially spanning a vessel shall be moved clear of the vessel if safe to do so; and (B) The crane shall be secured against travel, using all available means of securing.",
+          "page": 3,
+          "bbox": [
+            312.00159999999994,
+            591.216,
+            480.1056,
+            671.216
+          ],
+          "section": "(ii) When the wind reaches the",
+          "kind": "text",
+          "source_hash": "89d0e74f8715e0f70434b519f33d051d850a8917d804e85103d2aee7f0cd75a6"
+        },
+        {
+          "id": "OSHA-1917-45:db6d0b8a4baf22",
+          "text": "(5) The employer shall monitor local weather conditions by subscribing to a weather service or using equally effective means. 46",
+          "page": 3,
+          "bbox": [
+            306.0,
+            672.216,
+            480.07359999999994,
+            727.52
+          ],
+          "section": "(5) The employer shall monitor local",
+          "kind": "text",
+          "source_hash": "4b08225e6a0c41312288f2341a2d69442f62f3f1c72f0604b74842027bf0a40f"
+        },
+        {
+          "id": "OSHA-1917-45:afabfc55bfb2db",
+          "text": "Occupational Safety and Health Admin.",
+          "page": 4,
+          "bbox": [
+            132.0,
+            158.66499999999996,
+            306.0,
+            167.66499999999996
+          ],
+          "section": "(5) The employer shall monitor local",
+          "kind": "text",
+          "source_hash": "3dfdc572cb91d6b57d88cd08f61f3a4a2ff0b32ee211f80456da79115b6c804c"
+        },
+        {
+          "id": "OSHA-1917-45:9a4e9f68916c12",
+          "text": "(6) Stops and bumpers. (i) The ends of all tracks shall be equipped with stops or bumpers. If a stop engages the tread of the wheel, it shall be of a height not less than the radius of the wheel.",
+          "page": 4,
+          "bbox": [
+            132.0,
+            177.216,
+            300.0744,
+            221.216
+          ],
+          "section": "(6) Stops and bumpers. (i) The ends of",
+          "kind": "text",
+          "source_hash": "5bac514a5967446d264f8ff2889c92f541b29ab373dc5bf2c9180e269a123bf8"
+        },
+        {
+          "id": "OSHA-1917-45:01399c0d66da2b",
+          "text": "(ii) When more than one crane operates on the same runway or more than one trolley on the same bridge, each crane or trolley shall be equipped with bumpers or equivalent devices at adjacent ends subject to impact.",
+          "page": 4,
+          "bbox": [
+            132.0,
+            222.216,
+            300.08,
+            275.216
+          ],
+          "section": "(ii) When more than one crane oper-",
+          "kind": "text",
+          "source_hash": "f1002fad6b2e354b25d2c7aa30387c25901b9f5cd0fcf8d044d8ce467a47ec1d"
+        },
+        {
+          "id": "OSHA-1917-45:0cf38e30b79f49",
+          "text": "(7) Employee exposure to crane movement. When employees may be in the vicinity of the tracks, crane trucks shall be equipped with personnel-deflecting guards.",
+          "page": 4,
+          "bbox": [
+            132.0,
+            276.216,
+            300.07200000000006,
+            320.216
+          ],
+          "section": "(7) Employee exposure to crane move-",
+          "kind": "text",
+          "source_hash": "419fce3912d31918e69748cde5a96b083e5d25f3203e2340575d33e608dcd429"
+        },
+        {
+          "id": "OSHA-1917-45:6aa374503f82b2",
+          "text": "(8) Pedestrian clearance. If the track area is used for employee passage or for work, a minimum clearance of three feet (.91 m) shall be provided between trucks or the structures of rail-mounted cranes and any other structure or obstruction. When the required clearance is not available on at least one side of the crane’s trucks, the area shall not be used and shall be marked and identified.",
+          "page": 4,
+          "bbox": [
+            132.0,
+            321.216,
+            300.088,
+            419.216
+          ],
+          "section": "(8) Pedestrian clearance. If the track",
+          "kind": "text",
+          "source_hash": "52d4a59cedd0fde281464d594e99cfc828758dedd0263d9f4fe8c14fc4a09c50"
+        },
+        {
+          "id": "OSHA-1917-45:e6419c58182961",
+          "text": "(9) Warning devices. Rail-mounted cranes shall be equipped with an effective travel warning device which shall be used to warn employees who may be in the path of the moving crane.",
+          "page": 4,
+          "bbox": [
+            132.0008,
+            420.216,
+            300.05680000000007,
+            464.216
+          ],
+          "section": "(9) Warning devices. Rail-mounted",
+          "kind": "text",
+          "source_hash": "1c32a28561ae261c516e1288573104548ec9a7d2c2f6ed5072aaa417653a3416"
+        },
+        {
+          "id": "OSHA-1917-45:139d60aa1e8977",
+          "text": "(10) Communications. Means of communication shall be provided between the operator’s cab and the base of the gantry of all rail-mounted cranes. This requirement may be met by telephone, radio, sound-signalling system or other effective methods, but not solely by hand-signalling.",
+          "page": 4,
+          "bbox": [
+            132.0016,
+            465.216,
+            300.0776,
+            536.216
+          ],
+          "section": "(10) Communications. Means of com-",
+          "kind": "text",
+          "source_hash": "9866d36bc7e3b0a179572ae3597b6be63d36c06388a065dd2c40003df2464720"
+        },
+        {
+          "id": "OSHA-1917-45:2382746e5b7325",
+          "text": "(11) Limit switch bypass systems shall be secured during all cargo operations. Such bypass systems shall not be used except in an emergency or during non-cargo handling operations such as stowing cranes or derricks or performing repairs. When a situation requiring the use of a bypass system or the readjustment of a limit switch arises, it shall be done only under the direction of a crane mechanic.",
+          "page": 4,
+          "bbox": [
+            132.0016,
+            537.216,
+            300.0856,
+            635.216
+          ],
+          "section": "(11) Limit switch bypass systems",
+          "kind": "text",
+          "source_hash": "eead9c7ed06f38df7e506551d528d7987116e0148e246328942ddc22adb71c0b"
+        },
+        {
+          "id": "OSHA-1917-45:cc2b7ade270f6f",
+          "text": "(h) Stabilizing of locomotive cranes. Loads may be hoisted by locomotive cranes only if outriggers are in place, unless means are taken to prevent the load being carried by the truck springs of the crane.",
+          "page": 4,
+          "bbox": [
+            132.0016,
+            636.216,
+            300.07360000000006,
+            689.216
+          ],
+          "section": "(h) Stabilizing of locomotive cranes.",
+          "kind": "text",
+          "source_hash": "5db37c815c501443e5057eebd0c3752c36df75434b8d65cb65bcef350924b538"
+        },
+        {
+          "id": "OSHA-1917-45:fe0787e415d33a",
+          "text": "(i) Operations. (1) Use of cranes together. When two or more cranes hoist 24",
+          "page": 4,
+          "bbox": [
+            132.0016,
+            690.216,
+            306.0,
+            727.52
+          ],
+          "section": "(i) Operations. (1) Use of cranes to-",
+          "kind": "text",
+          "source_hash": "18edd4a1a8456452812fdbc48daa7da09aee16520bb28d3599f9c3685c382e46"
+        },
+        {
+          "id": "OSHA-1917-45:28c000bf5663e1",
+          "text": "., Labor §1917.45 a load in unison, a designated person shall direct the operation and instruct personnel in positioning, rigging of the load and movements to be made.",
+          "page": 4,
+          "bbox": [
+            306.0,
+            158.66499999999996,
+            480.0576,
+            212.216
+          ],
+          "section": "(i) Operations. (1) Use of cranes to-",
+          "kind": "text",
+          "source_hash": "588b9ebec813d6525a1aed8f5bdd8c4670aedef14d367dd1eb869af6afcf63d1"
+        },
+        {
+          "id": "OSHA-1917-45:fb7af90945c387",
+          "text": "(2) Guarding of swing radius. Accessible areas within the swing radius of the body of a revolving crane shall be physically guarded during operations to prevent an employee from being caught between the body of the crane and any fixed structure or between parts of the crane.",
+          "page": 4,
+          "bbox": [
+            312.0016,
+            213.216,
+            480.108,
+            284.216
+          ],
+          "section": "(2) Guarding of swing radius. Acces-",
+          "kind": "text",
+          "source_hash": "173c536b9b17af3f17d8b2d6378f642d429202c939d4daf0377f54967dbcc931"
+        },
+        {
+          "id": "OSHA-1917-45:485e09b5e826ea",
+          "text": "(3) Securing mobile crane components in transit. The crane’s superstructure and boom shall be secured against rotation and carried in line with the direction of travel except when negotiating turns with an operator in the cab or when the boom is supported on a dolly. The empty hook or other attachment shall be secured.",
+          "page": 4,
+          "bbox": [
+            312.0016,
+            285.216,
+            480.05760000000004,
+            365.216
+          ],
+          "section": "(3) Securing mobile crane components in",
+          "kind": "text",
+          "source_hash": "6fc5e690567add888dd82f5c556a5a6b4239c936dc6bcd6d9b6b75b97a948d02"
+        },
+        {
+          "id": "OSHA-1917-45:4d593c7fc2c708",
+          "text": "(4) Unattended cranes. The following steps shall be taken before leaving a crane unattended between work periods:",
+          "page": 4,
+          "bbox": [
+            312.0016,
+            366.216,
+            480.072,
+            401.216
+          ],
+          "section": "(4) Unattended cranes. The following",
+          "kind": "text",
+          "source_hash": "6ebb4c1914268787438db70a34fb7f41873b44fb50846cd25a7df364d0abde67"
+        },
+        {
+          "id": "OSHA-1917-45:dfab5f4e64624d",
+          "text": "(i) Suspended loads, such as those hoisted by lifting magnets or clamshell buckets, shall be landed unless the storage position or maximum hoisting of the suspended device will provide equivalent safety;",
+          "page": 4,
+          "bbox": [
+            312.0016,
+            402.216,
+            480.04960000000005,
+            455.216
+          ],
+          "section": "(i) Suspended loads, such as those",
+          "kind": "text",
+          "source_hash": "4f9775a41c1cbf7763ae447df14b6499d5fb5aebf9c7f915b0a6d05767147cc1"
+        },
+        {
+          "id": "OSHA-1917-45:2bb95e5078b79c",
+          "text": "(ii) Clutches shall be disengaged;",
+          "page": 4,
+          "bbox": [
+            320.0016,
+            456.216,
+            458.72159999999997,
+            464.216
+          ],
+          "section": "(ii) Clutches shall be disengaged;",
+          "kind": "text",
+          "source_hash": "535e91adee415659a698d4290b1cacedf023948e48893c041501f95815980185"
+        },
+        {
+          "id": "OSHA-1917-45:ec699340150857",
+          "text": "(iii) The power supply shall be shut off;",
+          "page": 4,
+          "bbox": [
+            312.0016,
+            465.216,
+            479.9696,
+            482.216
+          ],
+          "section": "(iii) The power supply shall be shut",
+          "kind": "text",
+          "source_hash": "13b659e5c5b0e5fadf15337102161c4d5584d1eb1f66cfe097eaa58c7a80ef85"
+        },
+        {
+          "id": "OSHA-1917-45:9113b4ba58b5c6",
+          "text": "(iv) The crane shall be secured against accidental travel; and",
+          "page": 4,
+          "bbox": [
+            312.0016,
+            483.216,
+            479.9816,
+            500.216
+          ],
+          "section": "(iv) The crane shall be secured",
+          "kind": "text",
+          "source_hash": "df7972c7b1122a5523bd56b8e593cc03032f16da6c3f810c6c6ce1af1ae44588"
+        },
+        {
+          "id": "OSHA-1917-45:fd6412fcf4aad1",
+          "text": "(v) The boom shall be lowered or secured against movement.",
+          "page": 4,
+          "bbox": [
+            312.0016,
+            501.216,
+            479.9616,
+            518.216
+          ],
+          "section": "(v) The boom shall be lowered or se-",
+          "kind": "text",
+          "source_hash": "20572e8eb90906ab5dbfcab9f370df516cf2e4175f4f0ddf60c411e1b3bad087"
+        },
+        {
+          "id": "OSHA-1917-45:e3cd708376871b",
+          "text": "(5) Operating near electric power lines.",
+          "page": 4,
+          "bbox": [
+            320.0016,
+            519.216,
+            480.02160000000003,
+            527.232
+          ],
+          "section": "(5) Operating near electric power lines.",
+          "kind": "text",
+          "source_hash": "679a1ca350e86884d3f25fc253fa2626bf33b0c5eb441d060e7d984fdf3627ad"
+        },
+        {
+          "id": "OSHA-1917-45:f1984283b6e37f",
+          "text": "(i) Clearance. Unless electrical distribution and transmission lines are de-energized and visibly grounded at the point of work, or unless insulating barriers not a part of or attached to the crane have been erected to prevent physical contact with lines, cranes may be operated near power lines only in accordance with the following: (A) For lines rated 50 kV or below, minimum clearance between the lines and any part of the crane or load shall be 10 feet (3.05 m); (B) For lines rated over 50 kV, minimum clearance between the lines and any part of the crane or load shall be either 10 feet (3.05 m) plus 0.4 inch (10.16 mm) for each 1 kV over 50 kV, or twice the length of the line insulator, but never less than 10 feet; and 47",
+          "page": 4,
+          "bbox": [
+            306.0,
+            528.216,
+            480.07360000000006,
+            727.52
+          ],
+          "section": "(i) Clearance. Unless electrical distribu-",
+          "kind": "text",
+          "source_hash": "2615cc84d5330c864bba15934caf4b11590ff33a8b71256cdf20fc1215448504"
+        },
+        {
+          "id": "OSHA-1917-45:7fa37fb2fc42b1",
+          "text": "§1917.45 (C) In transit with no load and boom lowered, the clearance shall be a minimum of 4 feet (1.22 m).",
+          "page": 5,
+          "bbox": [
+            132.0,
+            158.66499999999996,
+            300.016,
+            203.216
+          ],
+          "section": "(i) Clearance. Unless electrical distribu-",
+          "kind": "text",
+          "source_hash": "c99a8c6e6b09923fa964f871eeca7f92113918a2ce95bb17e5c3641c837ee88c"
+        },
+        {
+          "id": "OSHA-1917-45:39749970ec00b2",
+          "text": "(ii) Boom guards. Cage-type boom guards, insulating links or proximity warning devices may be used on cranes, but they shall not be used in place of the clearances required by paragraph",
+          "page": 5,
+          "bbox": [
+            132.0,
+            204.91600000000005,
+            300.06399999999996,
+            248.91600000000005
+          ],
+          "section": "(ii) Boom guards. Cage-type boom",
+          "kind": "text",
+          "source_hash": "130991a82187f50e89aaaa9a9c8939e7e04d85800900b5259743c2f384b5f379"
+        },
+        {
+          "id": "OSHA-1917-45:1252c557512347",
+          "text": "(i)(5)(i) of this section.",
+          "page": 5,
+          "bbox": [
+            132.0,
+            249.91600000000005,
+            226.964,
+            257.91600000000005
+          ],
+          "section": "(i)(5)(i) of this section.",
+          "kind": "text",
+          "source_hash": "8bd736a06bf3d3df6f03c6bc3d24a79867d3a5c8415bf0a7ee1f597c64037c00"
+        },
+        {
+          "id": "OSHA-1917-45:956a7ea8d945dd",
+          "text": "(iii) Determination of energized lines. Any overhead line shall be presumed to be energized until the owner of the line indicates that it is not energized.",
+          "page": 5,
+          "bbox": [
+            132.0,
+            259.6160000000001,
+            300.04,
+            294.6160000000001
+          ],
+          "section": "(iii) Determination of energized lines.",
+          "kind": "text",
+          "source_hash": "33ba4d6a16c0337b128f39f076ef00163cf4ddc483e7fb25a74354a834c560bd"
+        },
+        {
+          "id": "OSHA-1917-45:50aa3ec33b7740",
+          "text": "(j) Protection for employees being hoisted. (1) No employee shall be hoisted by the load hoisting apparatus of a crane or derrick except:",
+          "page": 5,
+          "bbox": [
+            132.0,
+            296.3160000000001,
+            300.108,
+            331.3160000000001
+          ],
+          "section": "(j) Protection for employees being hoist-",
+          "kind": "text",
+          "source_hash": "b9728bdccd0c6004a0a92d691b4bebaa4631a3d2a4ea45268747bab547792e2d"
+        },
+        {
+          "id": "OSHA-1917-45:ef36b801ba22af",
+          "text": "(i) On intermodal container spreaders, equipped in accordance with paragraph (j)(8) of this section; or",
+          "page": 5,
+          "bbox": [
+            132.0,
+            333.0160000000001,
+            300.03999999999996,
+            359.0160000000001
+          ],
+          "section": "(i) On intermodal container spread-",
+          "kind": "text",
+          "source_hash": "7071d18c8b28c1fbc007028dcd9e110a64e9b48986f74f112c706e791be8158b"
+        },
+        {
+          "id": "OSHA-1917-45:71241304d8477a",
+          "text": "(ii) In a boatswain’s chair or other device rigged to prevent it from accidental disengagement from the hook or supporting member; or",
+          "page": 5,
+          "bbox": [
+            132.0,
+            360.71600000000007,
+            300.016,
+            395.71600000000007
+          ],
+          "section": "(ii) In a boatswain’s chair or other",
+          "kind": "text",
+          "source_hash": "9ff56e8278799842151cd17179b0bb2cdfbc313dd06e0c74e180dba43a701c3f"
+        },
+        {
+          "id": "OSHA-1917-45:a1b27f8111e661",
+          "text": "(iii) On a platform meeting the following requirements: (A) Enclosed by a railing or other means providing protection equivalent to that described in §1917.112(c). If equipped with open railings, the platform shall be fitted with toe boards; (B) Having a safety factor of four based on ultimate strength; (C) Bearing a plate or permanent marking indicating maximum load rating, which shall not be exceeded, and the weight of the platform itself; (D) Equipped with a device to prevent access doors, when used, from opening accidentally; (E) Equipped with overhead protection for employees on the platform if they are exposed to falling objects or overhead hazards; (F) Secured to the load line by means other than wedge and socket attachments, unless the free (bitter) end of the line is secured back to itself by a clamp placed as close above the wedge as possible.",
+          "page": 5,
+          "bbox": [
+            132.0,
+            397.41600000000005,
+            300.08000000000004,
+            634.0160000000001
+          ],
+          "section": "(iii) On a platform meeting the fol-",
+          "kind": "text",
+          "source_hash": "bab8818a88aac37164f0d5c80f752e0cf7c41bf87183d9f110839a4dafb97032"
+        },
+        {
+          "id": "OSHA-1917-45:43bfdfea11b642",
+          "text": "(2) Except in an emergency, the hoisting mechanism of all cranes or derricks used to hoist personnel shall operate only in power up and power down, with automatic brake application when not hoisting or lowering.",
+          "page": 5,
+          "bbox": [
+            132.0,
+            635.6160000000001,
+            300.03999999999996,
+            688.6160000000001
+          ],
+          "section": "(2) Except in an emergency, the",
+          "kind": "text",
+          "source_hash": "3be74b96ab9921cf05f2d6a54ff1ff589620133f63c06d2dd833ee1fdbb0f619"
+        },
+        {
+          "id": "OSHA-1917-45:4efc5c1093b168",
+          "text": "(3) Variable radius booms of a crane or derrick used to hoist personnel shall 24",
+          "page": 5,
+          "bbox": [
+            132.0,
+            690.2160000000001,
+            306.0,
+            727.52
+          ],
+          "section": "(3) Variable radius booms of a crane",
+          "kind": "text",
+          "source_hash": "398eb8109f96dfc239611545c8d80e4bf3317ef7dde997352efcb3a5ec25dab3"
+        },
+        {
+          "id": "OSHA-1917-45:546220b82b0ba1",
+          "text": "29 CFR Ch. XVII (7–1–25 Edition) be so constructed or secured as to prevent accidental boom movement.",
+          "page": 5,
+          "bbox": [
+            312.0,
+            158.66499999999996,
+            480.01599999999996,
+            194.31600000000014
+          ],
+          "section": "(3) Variable radius booms of a crane",
+          "kind": "text",
+          "source_hash": "b926b418c1baf3839ddd37f6bdd2309feedaff74e5ee3e7d327df12351d91678"
+        },
+        {
+          "id": "OSHA-1917-45:13bedec3c5b19d",
+          "text": "(4) Platforms or devices used to hoist employees shall be inspected for defects before each day’s use and shall be removed from service if defective.",
+          "page": 5,
+          "bbox": [
+            312.0,
+            196.1160000000001,
+            480.056,
+            231.41600000000017
+          ],
+          "section": "(4) Platforms or devices used to hoist",
+          "kind": "text",
+          "source_hash": "11b946b7ec922262f46b1e3289ce6ade64c2199ae959b8627edbb13d6106df51"
+        },
+        {
+          "id": "OSHA-1917-45:9a76982cdac1da",
+          "text": "(5) Employees being hoisted shall remain in continuous sight of and communication with the operator or signalman.",
+          "page": 5,
+          "bbox": [
+            312.0,
+            233.21600000000012,
+            480.056,
+            268.5160000000002
+          ],
+          "section": "(5) Employees being hoisted shall re-",
+          "kind": "text",
+          "source_hash": "ea49de63eca8a885358238474141b822bc3f0ee2cbf81216a10c1836a85ba834"
+        },
+        {
+          "id": "OSHA-1917-45:4a1509806a4641",
+          "text": "(6) Operators shall remain at the controls when employees are hoisted.",
+          "page": 5,
+          "bbox": [
+            312.0,
+            270.31600000000014,
+            480.064,
+            287.41600000000017
+          ],
+          "section": "(6) Operators shall remain at the con-",
+          "kind": "text",
+          "source_hash": "17b477433bf740cd339036e76c39d71f078756669a13efdb81052694c49195d8"
+        },
+        {
+          "id": "OSHA-1917-45:1e64706699ce92",
+          "text": "(7) Cranes shall not travel while employees are hoisted, except in emergency or in normal tier to tier transfer of employees during container operations.",
+          "page": 5,
+          "bbox": [
+            312.0,
+            289.2160000000002,
+            480.10400000000004,
+            333.4160000000002
+          ],
+          "section": "(7) Cranes shall not travel while em-",
+          "kind": "text",
+          "source_hash": "24f835b560d8eb6a2e2e2c358d6fcb44854ac064a1916a8efdbf2c129e9502c3"
+        },
+        {
+          "id": "OSHA-1917-45:f7cf5ae076fd29",
+          "text": "(8) When intermodal container spreaders are used to transfer employees to or from the tops of containers, the spreaders shall be equipped with a personnel platform equipped with fixed railings, provided that the railings have one or more openings for access. The openings shall be fitted with a means of closure, such as chains with hooks. Existing railings shall be at least 36 inches (0.91 m) in height. New railings installed after October 3, 1983 shall be 42 inches (1.07 m), plus or minus 3 inches (7.62 cm), in height. The provisions of paragraphs (j)(1)(iii)(C),",
+          "page": 5,
+          "bbox": [
+            312.0,
+            335.21600000000024,
+            480.09599999999995,
+            469.21600000000024
+          ],
+          "section": "(8) When intermodal container",
+          "kind": "text",
+          "source_hash": "b9477e05806cfcf7a2727fcdf95ce7027003b5046045d184481970768759d921"
+        },
+        {
+          "id": "OSHA-1917-45:58b1c3f148238e",
+          "text": "(j)(1)(iii)(D), and (j)(1)(iii)(F) of this section also apply to personnel platforms when such container spreaders are used.",
+          "page": 5,
+          "bbox": [
+            312.0,
+            470.21600000000024,
+            480.0559999999999,
+            505.21600000000024
+          ],
+          "section": "(j)(1)(iii)(D), and (j)(1)(iii)(F) of this",
+          "kind": "text",
+          "source_hash": "fce49df14241d004663fb1d7a6029aa68b074a9cb4a323c6d53476c5ca01a1e8"
+        },
+        {
+          "id": "OSHA-1917-45:b7f43115e2a697",
+          "text": "(9) Employees shall not be hoisted on intermodal container spreaders while a load is engaged.",
+          "page": 5,
+          "bbox": [
+            312.0,
+            507.01600000000025,
+            480.04800000000006,
+            533.0160000000003
+          ],
+          "section": "(9) Employees shall not be hoisted on",
+          "kind": "text",
+          "source_hash": "c8c86e5c0e6c518141d6f16522b985793f5f96bf7ae3636b3f44b9d60fd7e393"
+        },
+        {
+          "id": "OSHA-1917-45:1d409e02abc156",
+          "text": "(10) All cranes and derricks used to hoist personnel shall be equipped with an anti-two-blocking device.",
+          "page": 5,
+          "bbox": [
+            312.0,
+            534.8160000000003,
+            480.008,
+            560.8160000000003
+          ],
+          "section": "(10) All cranes and derricks used to",
+          "kind": "text",
+          "source_hash": "918b7e47dad641adc48d239c8bc77adca8e58b43fbddebaf0b578928bacabf70"
+        },
+        {
+          "id": "OSHA-1917-45:11dc01f4eaeafd",
+          "text": "(k) Routine inspection. (1) Designated persons shall visually inspect each crane and derrick on each day of use for defects in functional operating components and shall report any defect found to the employer. The employer shall inform the operator of the findings.",
+          "page": 5,
+          "bbox": [
+            312.0008,
+            562.6160000000002,
+            480.08080000000007,
+            633.6160000000002
+          ],
+          "section": "(k) Routine inspection. (1) Designated",
+          "kind": "text",
+          "source_hash": "fcdd967fe46e42ea02eca47e39671efeec041c74f84a3632a52aa969871884d8"
+        },
+        {
+          "id": "OSHA-1917-45:532165acb81d5c",
+          "text": "(2) A designated person shall thoroughly inspect all functional components and accessible structural features of each crane or device at monthly intervals.",
+          "page": 5,
+          "bbox": [
+            312.0008,
+            635.4160000000003,
+            480.06480000000005,
+            679.4160000000003
+          ],
+          "section": "(2) A designated person shall thor-",
+          "kind": "text",
+          "source_hash": "54ef188fa2d344c1aa126ae39a42dd3fb9d6c52a128b74c517d6c16248dd2989"
+        },
+        {
+          "id": "OSHA-1917-45:1e948960b95420",
+          "text": "(3) Any defects found during such inspections which may create a safety hazard shall be corrected before further 48",
+          "page": 5,
+          "bbox": [
+            306.0,
+            681.2160000000002,
+            480.0488,
+            727.52
+          ],
+          "section": "(3) Any defects found during such in-",
+          "kind": "text",
+          "source_hash": "42605422246905d4b16c098be29ffec7b524f57cb891e79fdeb35f63e27a81b3"
+        },
+        {
+          "id": "OSHA-1917-45:eceb53fd60520b",
+          "text": "Occupational Safety and Health Admin. equipment use. Repairs shall be performed only by designated persons.",
+          "page": 6,
+          "bbox": [
+            132.0,
+            158.66499999999996,
+            306.0,
+            194.11599999999999
+          ],
+          "section": "(3) Any defects found during such in-",
+          "kind": "text",
+          "source_hash": "5d176d540d22dc455115b2232fe112e7e1324049ac6197aa39e7ca699630bab2"
+        },
+        {
+          "id": "OSHA-1917-45:c8f9b2d3f9145a",
+          "text": "(4) A record of monthly inspections shall be maintained for six months in or on the crane or derrick or at the terminal. [48 FR 30909, July 5, 1983, as amended at 62 FR 40199, July 25, 1997; 65 FR 40940, June 30, 2000]",
+          "page": 6,
+          "bbox": [
+            132.0,
+            194.91599999999994,
+            300.20719999999994,
+            258.0644000000001
+          ],
+          "section": "(4) A record of monthly inspections",
+          "kind": "text",
+          "source_hash": "5f4fb72c4b23d49021ede897da823505d4d3573f3a94fe66ee6da0309884c283"
+        }
+      ],
+      "extracted_at": "2026-11-19T08:19:11.065868+00:00",
+      "scope_note": "公开资料用于检索方法演示；保持原发布机构、地域和版本，未经现场确认不转换为本地运维要求。"
+    },
+    {
+      "id": "OSHA-1917-50",
+      "file": "osha_1917_50_2025.pdf",
+      "title": "OSHA 1917.50 — 港口装卸设备检验认证",
+      "publisher": "美国 OSHA / GovInfo",
+      "edition": "2025",
+      "device": "crane",
+      "category": "regulation",
+      "jurisdiction": "US",
+      "section": "1917.50",
+      "topics": "港口 装卸 检验 认证 证书 年检 四年 吊具 crane certification certificate annual quadrennial test spreader",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol7/pdf/CFR-2025-title29-vol7-sec1917-50.pdf",
+      "path": "datasets/hierarchical_retrieval_v1/sources/osha_1917_50_2025.pdf",
+      "sha256": "cb72c85db940fc72d3fd397ac7231754a35f41c751f4641f0762f4385b80cd0c",
+      "revision": 1,
+      "status": "ACTIVE",
+      "nodes": [
+        {
+          "id": "OSHA-1917-50:7fde0d841fa588",
+          "text": "§1917.50 Certification of marine terminal material handling devices (See also mandatory appendix I, of this part).",
+          "page": 1,
+          "bbox": [
+            312.0,
+            566.1399999999998,
+            480.128,
+            597.8399999999997
+          ],
+          "section": "OSHA 1917.50 — 港口装卸设备检验认证",
+          "kind": "text",
+          "source_hash": "bc7ee986f6c4d8fbdfc434e9de483c494d2f5435e178b758fc3a6ff0de93434b"
+        },
+        {
+          "id": "OSHA-1917-50:367c2d06171b30",
+          "text": "(a) The employer shall not use any material handling device listed in paragraph (c) of this section until he has ascertained that the device has been certificated, as evidenced by current and valid documents attesting to compliance with the requirements of paragraph (b) of this section.",
+          "page": 1,
+          "bbox": [
+            312.0,
+            601.2159999999998,
+            480.032,
+            671.5159999999998
+          ],
+          "section": "(a) The employer shall not use any",
+          "kind": "text",
+          "source_hash": "a52535c574b209dbcb9f9c503bc97ba5a95e0dd7ded57ad30325b1bb1178d805"
+        },
+        {
+          "id": "OSHA-1917-50:e5991d11c1acca",
+          "text": "(1) Certification surveys are to be completed for the conditions of use found at the time such surveys are completed, with the understanding 51",
+          "page": 1,
+          "bbox": [
+            306.0,
+            672.3159999999998,
+            480.04,
+            727.52
+          ],
+          "section": "(1) Certification surveys are to be",
+          "kind": "text",
+          "source_hash": "a6f51d46fc009d9e6158fde4b4fbf2b77142d6c0d6ba35b9a5024e7825485d5e"
+        },
+        {
+          "id": "OSHA-1917-50:fe6c4ea15370ae",
+          "text": "§1917.50 that equipment owners/users can change the configurations of the equipment according to the manufacturer’s specifications without affecting the established certification status for the equipment.",
+          "page": 2,
+          "bbox": [
+            132.0,
+            158.66499999999996,
+            300.02,
+            230.216
+          ],
+          "section": "(1) Certification surveys are to be",
+          "kind": "text",
+          "source_hash": "f53689f75af435a0de95cf2d97aa8f67924551b740891dc2d241bc9a8406e10d"
+        },
+        {
+          "id": "OSHA-1917-50:263ceb0cfba52e",
+          "text": "(2) In cases of foreign manufactured cranes, there shall be an owner’s warranty that the design is adequate for the intended use. The warranty shall be based on a thorough examination of the design specifications by a registered professional engineer familiar with the equipment.",
+          "page": 2,
+          "bbox": [
+            132.0,
+            231.216,
+            300.05600000000004,
+            302.216
+          ],
+          "section": "(2) In cases of foreign manufactured",
+          "kind": "text",
+          "source_hash": "fbce2ebc16f69cec560632516b57fcdfe683ada811ffa93d8f4920edd570251c"
+        },
+        {
+          "id": "OSHA-1917-50:c415b181c89e94",
+          "text": "(b) The certifications required by this section shall be performed:",
+          "page": 2,
+          "bbox": [
+            132.0,
+            303.216,
+            300.036,
+            320.216
+          ],
+          "section": "(b) The certifications required by this",
+          "kind": "text",
+          "source_hash": "250df91f503fd8175c3debfe4363e723c90a5d65cedd928fa5afe8f2fdf06a2d"
+        },
+        {
+          "id": "OSHA-1917-50:120497d1521669",
+          "text": "(1) In accordance with part 1919 of this chapter, by persons then currently accredited by the Occupational Safety and Health Administration as provided in that part; or",
+          "page": 2,
+          "bbox": [
+            132.0,
+            321.216,
+            300.0680000000001,
+            365.216
+          ],
+          "section": "(1) In accordance with part 1919 of",
+          "kind": "text",
+          "source_hash": "4e4dca9da50dc5c1e1bb596c954093235044cd8af1982626eeaf74ca5d8c3edd"
+        },
+        {
+          "id": "OSHA-1917-50:07519f5ae880cd",
+          "text": "(2) In accordance with standards established and enforced by the state in which the device is located or by a political subdivision thereof, which have been found by the Secretary to be compatible with part 1919 of this chapter, by persons designated as competent to perform such certification by competent state authority and recognized as such by the Secretary.",
+          "page": 2,
+          "bbox": [
+            132.0,
+            366.216,
+            300.072,
+            455.216
+          ],
+          "section": "(2) In accordance with standards es-",
+          "kind": "text",
+          "source_hash": "8ce03bc7a3e65818daa7647e9fad2c69c8554ed5663e0b2bbac0c52f99a8b725"
+        },
+        {
+          "id": "OSHA-1917-50:0add7db50d888a",
+          "text": "(c) The marine terminal material handling devices listed below shall be certificated in the following manner:",
+          "page": 2,
+          "bbox": [
+            132.0,
+            456.216,
+            300.00800000000004,
+            482.216
+          ],
+          "section": "(c) The marine terminal material",
+          "kind": "text",
+          "source_hash": "b68ff26b8d51512e4c7d976442f7c8f17b7c36487e5b7a932f89fb2719f0166d"
+        },
+        {
+          "id": "OSHA-1917-50:353ffb31e8ad4d",
+          "text": "(1) Each crane and derrick shall be tested as a unit quadrennially, and shall be examined annually. Certificates of tests and examinations shall be made readily available for inspection.",
+          "page": 2,
+          "bbox": [
+            132.0,
+            483.216,
+            300.08000000000004,
+            536.216
+          ],
+          "section": "(1) Each crane and derrick shall be",
+          "kind": "text",
+          "source_hash": "2b57100165d0f999ad11fd80fc48406b73138091f16d3a3ed2b677ecb6c1e377"
+        },
+        {
+          "id": "OSHA-1917-50:bd524b91d1ec54",
+          "text": "(2) Bulk cargo spouts and suckers, together with any portable extensions and rigging or outriggers supporting them vertically, shall be examined annually. Certificates attesting to the required examination shall be made readily available for inspection.",
+          "page": 2,
+          "bbox": [
+            132.0,
+            537.216,
+            300.04799999999994,
+            599.216
+          ],
+          "section": "(2) Bulk cargo spouts and suckers, to-",
+          "kind": "text",
+          "source_hash": "39337dc78e7b45897afd12bf1e309c9eb724f37d89abdc4dd452ef746f154753"
+        },
+        {
+          "id": "OSHA-1917-50:6b0544bdd0f63c",
+          "text": "(3) Vertical pocket or bucket conveyors such as banana, sugar, and grain marine legs (other than those within a grain elevator structure) used within a marine terminal facility shall be examined annually. The annual examination shall include all supporting structures, rigging and mechanical components and observation of all steps of operations. Certificates attesting to the required examinations shall be readily available for inspection. 25",
+          "page": 2,
+          "bbox": [
+            132.0,
+            600.216,
+            306.0,
+            727.52
+          ],
+          "section": "(3) Vertical pocket or bucket con-",
+          "kind": "text",
+          "source_hash": "ad3aacd0a0ba13665b41afa802c278c4715314697acb62bb5621c1a9d2cf70e4"
+        },
+        {
+          "id": "OSHA-1917-50:f98da70af9da46",
+          "text": "29 CFR Ch. XVII (7–1–25 Edition)",
+          "page": 2,
+          "bbox": [
+            341.36,
+            158.66499999999996,
+            480.00050000000005,
+            167.66499999999996
+          ],
+          "section": "(3) Vertical pocket or bucket con-",
+          "kind": "text",
+          "source_hash": "923a869f961742d370b69864f917d9c553cf4e3d99a55ae8e67fce91e3b6516f"
+        },
+        {
+          "id": "OSHA-1917-50:2c84f995abc15b",
+          "text": "(4)(i) House fall cargo-handling gear in use shall be proof load tested as a unit upon initial certification and every fourth year thereafter. An examination shall be carried out in conjunction with each unit proof load test and annually thereafter. The unit test shall consist of a proof load of 25 percent in excess of the rated safe working load. Examinations shall include all supporting structures and components. Certificates attesting to the required tests and examinations shall be readily available for inspection.",
+          "page": 2,
+          "bbox": [
+            312.0,
+            177.216,
+            480.08,
+            302.216
+          ],
+          "section": "(4)(i) House fall cargo-handling gear",
+          "kind": "text",
+          "source_hash": "1f0fd19be0344052293bec4ba1ae873beaa765d3db0b6e74853c5a8b4e707a09"
+        },
+        {
+          "id": "OSHA-1917-50:690cd26d82679f",
+          "text": "(ii) House fall span beams or other house fall block supports shall be marked with the safe working load, which shall not be exceeded.",
+          "page": 2,
+          "bbox": [
+            312.0,
+            303.81600000000003,
+            480.06399999999996,
+            338.81600000000003
+          ],
+          "section": "(ii) House fall span beams or other",
+          "kind": "text",
+          "source_hash": "327c639c9e5d3d3d1236cf04f371628b4c3be8a95bbca68f674edec3a1a9aef9"
+        },
+        {
+          "id": "OSHA-1917-50:ad3c324b6ddaad",
+          "text": "(5) Special gear. (i) Special stevedoring gear provided by the employer, the strength of which depends upon components other than commonly used stock items such as shackles, ropes, or chains, and that has a Safe Working Load (SWL) greater than five short tons (10,000 lbs or 4.54 metric tons) shall be inspected and tested as a unit before initial use (see Table A in paragraph (c)(5)(ii) of this section). In addition, any special stevedoring gear that suffers damage necessitating structural repair shall be inspected and retested after repair and before being returned to service.",
+          "page": 2,
+          "bbox": [
+            312.0,
+            340.41600000000005,
+            480.08000000000004,
+            483.41600000000005
+          ],
+          "section": "(5) Special gear. (i) Special steve-",
+          "kind": "text",
+          "source_hash": "09827d7c29ad7f7aa9029de99f840a844b427b680e5b0593f7a7c9331b1ef832"
+        },
+        {
+          "id": "OSHA-1917-50:168dc2e7e473a5",
+          "text": "(ii) Special stevedoring gear provided by the employer that has a SWL of five short tons (10,000 lbs or 4.54 metric tons) or less shall be inspected and tested as a unit before initial use according to paragraphs (d) and (e) of this section or by a designated person (see Table A in this paragraph (c)(5)(ii)). TABLEA Safe working load Proof load Up to 20 short tons 25 percent in excess. (18.1metric tons). From 20 through 50 short 5 short tons in excess. tons (18.1 to 45.4 metric tons. Over 50 short tons (45.4 met- 10 percent in excess. ric tons).",
+          "page": 2,
+          "bbox": [
+            312.0,
+            485.0160000000001,
+            480.196,
+            644.1422
+          ],
+          "section": "(ii) Special stevedoring gear provided",
+          "kind": "text",
+          "source_hash": "19eacfa4a6d850b7872b07082bf282f3e46e8d0f9c643788e27c44d5d1262dfb"
+        },
+        {
+          "id": "OSHA-1917-50:b89f6b5a58324d",
+          "text": "(iii) Every spreader that is not a part of ship’s gear and is used for handling intermodal containers shall be inspected and tested before initial use to a proof load equal to 25 percent greater than its rated capacity. In addition, 52",
+          "page": 2,
+          "bbox": [
+            306.0,
+            653.9159999999999,
+            480.08399999999995,
+            727.52
+          ],
+          "section": "(iii) Every spreader that is not a part",
+          "kind": "text",
+          "source_hash": "d8c18ce143f91f932d09c43279c8db512a31656d6295d55dc182227ab3cba746"
+        },
+        {
+          "id": "OSHA-1917-50:e970befc5a36a8",
+          "text": "Occupational Safety and Health Admin. any spreader that suffers damage necessitating structural repair shall be inspected and retested after repair and before being returned to service.",
+          "page": 3,
+          "bbox": [
+            132.0,
+            158.66499999999996,
+            306.0,
+            212.51600000000008
+          ],
+          "section": "(iii) Every spreader that is not a part",
+          "kind": "text",
+          "source_hash": "b76733689d064216769413cd39d00158745aa70cb4f3d965ddbbd9990aed9bb2"
+        },
+        {
+          "id": "OSHA-1917-50:252f5149b40071",
+          "text": "(iv) All cargo handling gear covered by this section with a SWL greater than five short tons (10,000 lbs. or 4.54 metric tons) shall be proof load tested according to Table A of this section every 4 years in accordance with paragraph (b) of this section or by a designated person.",
+          "page": 3,
+          "bbox": [
+            132.0,
+            214.31600000000003,
+            300.07199999999995,
+            286.0160000000002
+          ],
+          "section": "(iv) All cargo handling gear covered",
+          "kind": "text",
+          "source_hash": "4dee1db98670a09283971746a93d09dacfc6453238a79b8de35f29313528710e"
+        },
+        {
+          "id": "OSHA-1917-50:1ed8cebcdfa7bd",
+          "text": "(v) Certificates and inspection and test records attesting to the tests required by this section shall be available for inspection.",
+          "page": 3,
+          "bbox": [
+            132.0,
+            287.8160000000002,
+            300.04800000000006,
+            323.11600000000027
+          ],
+          "section": "(v) Certificates and inspection and",
+          "kind": "text",
+          "source_hash": "8d8cf12e79b80ff560724794c1c88c87a047e287f939a13eda5e273837ea1af6"
+        },
+        {
+          "id": "OSHA-1917-50:2867dfec965540",
+          "text": "(6) Wire rope and loose gear obtained after October 3, 1983, and used for material handling shall have been tested and certificated before being placed into use in accordance with the provisions of paragraphs (a), (c), and (d) of §§1919.31 and 1919.32 through 1919.34 of this chapter as applicable. Certificates attesting to the required tests, inspections and examinations shall be available.",
+          "page": 3,
+          "bbox": [
+            132.0,
+            324.9160000000003,
+            300.08,
+            423.9160000000005
+          ],
+          "section": "(6) Wire rope and loose gear obtained",
+          "kind": "text",
+          "source_hash": "72424e072309d957f552d3aa4d8996fc9e31481e16a4d1fb24cf0398afbcb903"
+        },
+        {
+          "id": "OSHA-1917-50:a3a6370296a669",
+          "text": "(d) Disassembly and reassembly of equipment does not require recertification of the equipment provided that the equipment is reassembled and used in a manner consistent with its certification.",
+          "page": 3,
+          "bbox": [
+            132.0,
+            425.7160000000005,
+            300.05199999999996,
+            479.21600000000063
+          ],
+          "section": "(d) Disassembly and reassembly of",
+          "kind": "text",
+          "source_hash": "a59b0d0f52c750c2eee4bb08e34ac0c4a1a35092557c4b6e3c7cdd68be0505d4"
+        },
+        {
+          "id": "OSHA-1917-50:83147ef3c8fbe0",
+          "text": "(e) For equipment certificated in accordance with paragraph (b)(2) of this section and transferred to a job site in another state, the current certification shall remain valid until the next inspection or examination becomes due.",
+          "page": 3,
+          "bbox": [
+            132.0,
+            481.01600000000064,
+            300.092,
+            534.5160000000008
+          ],
+          "section": "(e) For equipment certificated in ac-",
+          "kind": "text",
+          "source_hash": "51433512abbd9778bc2537fa3d08b7bb6f6f628418527d1f37c98d1dc292233f"
+        },
+        {
+          "id": "OSHA-1917-50:13fcdb63cad3d3",
+          "text": "(f) Certification procedures shall not be construed as a substitute for, or cause for elimination of, normal operational inspection and maintenance routine throughout the year.",
+          "page": 3,
+          "bbox": [
+            132.0,
+            536.3160000000007,
+            300.02799999999996,
+            580.4160000000007
+          ],
+          "section": "(f) Certification procedures shall not",
+          "kind": "text",
+          "source_hash": "1f3e481d69af14e76e3e8bd9421f870f0715b1aed446b2efa61e5085000f3c34"
+        },
+        {
+          "id": "OSHA-1917-50:72e92e93f6a8cf",
+          "text": "(g)(1) Every unit of equipment requiring quadrennial certification shall have had such quadrennial certification within the previous 48 months. Equipment requiring annual certification shall have had such annual certification within the previous 12 months, except that no annual certification is required within 12 months after any required quadrennial certification. Annual examinations for certification may be accomplished up to one month early without effect on subsequent due dates. 25",
+          "page": 3,
+          "bbox": [
+            132.0,
+            582.2160000000008,
+            306.0,
+            727.52
+          ],
+          "section": "(g)(1) Every unit of equipment requir-",
+          "kind": "text",
+          "source_hash": "032c639094143901d85dcf98a66b83517ea0d2d097349110aa5f7cfdce0c49f7"
+        },
+        {
+          "id": "OSHA-1917-50:31de56bf184193",
+          "text": "(2) When certificated equipment is out of service for 6 months or more beyond the due date of a certification inspection, an examination equivalent to an initial certification, including unit proof load test, shall be performed before the equipment re-enters service.",
+          "page": 3,
+          "bbox": [
+            312.0,
+            177.2160000000008,
+            480.072,
+            239.2160000000008
+          ],
+          "section": "(2) When certificated equipment is",
+          "kind": "text",
+          "source_hash": "3361e72e3a85a5bd131f9e7ace3b8224b6bc80baa759babfdb083a72dd46e185"
+        },
+        {
+          "id": "OSHA-1917-50:be6cdfc1abb7ff",
+          "text": "(h) Loose gear obtained after October 3, 1983 shall bear a legible mark indicating that it has been tested (see paragraph (c)(6) of this section). Single sheave blocks shall be marked with safe working loads and proof test loads. Marks relating to testing shall be identifiable on the related certificates, which shall be available.",
+          "page": 3,
+          "bbox": [
+            312.0,
+            240.01600000000076,
+            480.024,
+            320.01600000000076
+          ],
+          "section": "(h) Loose gear obtained after October",
+          "kind": "text",
+          "source_hash": "473574e302544a4c683d1b147ca3beadc1d9e4c48ce80edcd1a864b5a0f66976"
+        },
+        {
+          "id": "OSHA-1917-50:4ef08b08a38ab9",
+          "text": "(i) Safe working load. (1) The safe working load of gear as specified in this section shall not be exceeded.",
+          "page": 3,
+          "bbox": [
+            312.0008,
+            320.81600000000077,
+            480.0648,
+            346.81600000000077
+          ],
+          "section": "(i) Safe working load. (1) The safe",
+          "kind": "text",
+          "source_hash": "baec941a8fe10f8f7bdfb528598d69214f69600811b544964c484cd59bafcfb4"
+        },
+        {
+          "id": "OSHA-1917-50:cd362ed2ccee60",
+          "text": "(2) All cargo handling gear provided by the employer with a safe working load greater than five short tons (10,000 lbs. or 4.54 metric tons) shall have its safe working load plainly marked on it.",
+          "page": 3,
+          "bbox": [
+            312.0008,
+            347.6160000000008,
+            480.0648,
+            391.6160000000008
+          ],
+          "section": "(2) All cargo handling gear provided",
+          "kind": "text",
+          "source_hash": "7eb426085529b4f4bb116e2dad2a1b3c90ddcc3b79c80eb3b08f2ce67400ed85"
+        },
+        {
+          "id": "OSHA-1917-50:ab144cc439b51a",
+          "text": "(j) Exceptions: The certification requirements of this section do not apply to the following equipment:",
+          "page": 3,
+          "bbox": [
+            312.0008,
+            392.4160000000008,
+            480.05600000000004,
+            418.4160000000008
+          ],
+          "section": "(j) Exceptions: The certification re-",
+          "kind": "text",
+          "source_hash": "db21aa92f853423f4bd4dfa35c3125092be0f9c15e2d1c28da37d446608ce06e"
+        },
+        {
+          "id": "OSHA-1917-50:1b1860b0a761cd",
+          "text": "(1) Small industrial crane trucks as described on page 8 and illustrated on page 13 of ASME B56.1, 1959, ‘‘Safety Code for Powered Industrial Trucks’’, and powered industrial trucks;",
+          "page": 3,
+          "bbox": [
+            312.0008,
+            419.2160000000008,
+            480.0808,
+            463.2160000000008
+          ],
+          "section": "(1) Small industrial crane trucks as",
+          "kind": "text",
+          "source_hash": "6de6bf7b5e96020b2198c66ddc545ffca097e37780018d56613036927b283baa"
+        },
+        {
+          "id": "OSHA-1917-50:c025662c2254c9",
+          "text": "(2) Any straddle truck not capable of straddling two or more intermodal containers 16 feet (4.88 m) in width; and",
+          "page": 3,
+          "bbox": [
+            312.0008,
+            464.0160000000008,
+            480.0408,
+            490.0160000000008
+          ],
+          "section": "(2) Any straddle truck not capable of",
+          "kind": "text",
+          "source_hash": "e8b6273c8847ea55c951ae2750708520dc3e6d53773fd1ee6e21bf9f19f59fde"
+        },
+        {
+          "id": "OSHA-1917-50:a965ec58182dbe",
+          "text": "(3) Gear used only for handling or holding hoses, handling ship’s stores or handling the gangway. [48 FR 30909, July 5, 1983, as amended at 49 FR 28551, July 13, 1984; 61 FR 5509, Feb. 13, 1996; 62 FR 40200, July 25, 1997; 64 FR 61506, Nov. 12, 1999; 65 FR 40940, June 30, 2000]",
+          "page": 3,
+          "bbox": [
+            312.0,
+            490.8160000000008,
+            480.2022999999999,
+            553.4649
+          ],
+          "section": "(3) Gear used only for handling or",
+          "kind": "text",
+          "source_hash": "2968c28d2fc2e978cff16a849d7d8007c2ba647825fade2f96a766498142a82e"
+        }
+      ],
+      "extracted_at": "2026-11-19T08:19:11.331273+00:00",
+      "scope_note": "公开资料用于检索方法演示；保持原发布机构、地域和版本，未经现场确认不转换为本地运维要求。"
+    },
+    {
+      "id": "HSE-INDG474",
+      "file": "hse_indg474.pdf",
+      "title": "HSE INDG474 — 工作场所起重设备指南",
+      "publisher": "英国 HSE",
+      "edition": "2017",
+      "device": "lifting",
+      "category": "guide",
+      "jurisdiction": "UK",
+      "section": null,
+      "topics": "起重设备 维护 检查 记录 检验 maintenance lifting equipment thorough examination inspection records",
+      "url": "https://www.hse.gov.uk/pubns/indg474.pdf",
+      "path": "datasets/hierarchical_retrieval_v1/sources/hse_indg474.pdf",
+      "sha256": "b0893dad84a80013583097607d5539af2b1227fb0ce620372aefa6dbcbe19d75",
+      "revision": 1,
+      "status": "ACTIVE",
+      "nodes": [
+        {
+          "id": "HSE-INDG474:4c477f0ecdd05a",
+          "text": "Lifting equipment at work A brief guide Introduction This leaflet is mainly for dutyholders (employers, the self-employed and people who have some level of control over lifting equipment). It provides advice on the Lifting Operations and Lifting Equipment Regulations 1998 (LOLER) which deal with the specific risks associated with the use of lifting equipment. It describes what you should do to protect yourself, your employees and others in the workplace. It will also be useful to employees and their representatives. LOLER covers work equipment in workplaces where the Health and Safety at Work etc Act 1974 (the HSW Act) applies, this includes factories, offshore installations, agricultural premises, construction sites, offices, shops, hospitals, hotels, places of entertainment etc. INDG474 Published 2017 As a dutyholder you should refer to the regulations and Approved Code of Practice to familiarise yourself fully with your duties (see Safe use of lifting equipment1). This leaflet supplements Providing and using work equipment safely (INDG291),2 which deals with the general duties relating to work equipment required by the Provision and Use of Work Equipment Regulations 1998 (PUWER).",
+          "page": 1,
+          "bbox": [
+            53.8583,
+            105.1037,
+            539.2726999999995,
+            471.1896
+          ],
+          "section": "HSE INDG474 — 工作场所起重设备指南",
+          "kind": "text",
+          "source_hash": "27f7dc2fe081cccc0c4ae9df4707b213e68e458d5bd44b8ef2dbbc5a4fcde41d"
+        },
+        {
+          "id": "HSE-INDG474:74d11e34ab927c",
+          "text": "What equipment is covered by LOLER? There are two important definitions you need to know: ■ ‘Lifting equipment’ means equipment used at work for lifting or lowering loads. The definition includes attachments used to anchor, fix or support the equipment (eg the runway for an overhead crane). ■ ‘Accessory for lifting’ means lifting equipment for attaching loads to machinery for lifting. The scope of LOLER is very wide and covers a range of work equipment, including: ■ cranes; ■ industrial lift trucks; ■ telehandlers; ■ passenger lifts; ■ hoists; ■ mobile elevating work platforms; ■ scissors lifts; ■ vehicle lifts; ■ vehicle tail lifts; ■ dumb waiters; ■ bath hoists. 1 of 11 pages",
+          "page": 1,
+          "bbox": [
+            178.5827,
+            495.6556,
+            541.4176,
+            801.89
+          ],
+          "section": "What equipment is covered by LOLER?",
+          "kind": "text",
+          "source_hash": "276e90fc63facd2a0bc0b3927e7f5608a8255670a08bcefe92cd1aa2c24e0d7c"
+        },
+        {
+          "id": "HSE-INDG474:c7660b05f61dd2",
+          "text": "It also includes lifting accessories such as: ■ slings; ■ hooks; ■ shackles; ■ eyebolts; ■ clamps and grabs; ■ magnets; ■ vacuum lifters; ■ crane forks; ■ lifting beams; ■ spreaders etc. If you allow employees to provide their own lifting equipment, this too is covered and should comply with LOLER.",
+          "page": 2,
+          "bbox": [
+            178.5827,
+            89.18959999999993,
+            525.2526999999997,
+            267.1895999999999
+          ],
+          "section": "What equipment is covered by LOLER?",
+          "kind": "text",
+          "source_hash": "4c428d2c1dcfc45126767620b76b3755c650a3d5e3a0fdefe58b2435263d5fa1"
+        },
+        {
+          "id": "HSE-INDG474:57d7c42256e5cf",
+          "text": "What equipment is not covered by LOLER? Some equipment used in lifting is not covered by LOLER, for example equipment whose principal function is not lifting, such as conveyor belts, or the three-point linkage on a tractor. Where this is the case, you would still have duties under PUWER to ensure the work equipment is safe and suitable. LOLER does not apply if you provide equipment to be used primarily by members of the public, such as passenger lifts in shopping centres or train stations. However, you still have duties under the HSW Act to ensure the equipment is safe. Following the requirements in LOLER will help you meet those duties. LOLER does not apply to escalators, which are covered more specifically by the Workplace (Health, Safety and Welfare) Regulations 1992. Items such as pallets, skips, ladles, one-trip integral slings attached to a load and similar containers are considered part of the load. They are not subject to the requirements relating to lifting equipment and accessories for lifting. However, LOLER does require every part of a load and anything attached to it and used in lifting to be of adequate strength.",
+          "page": 2,
+          "bbox": [
+            178.5827,
+            291.65559999999994,
+            536.8326999999997,
+            528.4589
+          ],
+          "section": "What equipment is not covered by LOLER?",
+          "kind": "text",
+          "source_hash": "5480f40d1d027911db6765fb3de8d1ebdf9355d9014829c70523ef5f2b8f7b24"
+        },
+        {
+          "id": "HSE-INDG474:c48bd18f2793cc",
+          "text": "What does LOLER require me to do? You need to make sure that when using any lifting equipment the requirements of LOLER are met. For example, you should make sure that all lifting equipment is: ■ sufficiently strong, stable and suitable for the proposed use. Similarly, the load and anything attached (eg timber pallets, lifting points) must be suitable; ■ positioned or installed to prevent the risk of injury, eg from the equipment or the load falling or striking people; ■ visibly marked with any appropriate information to be taken into account for its safe use, eg safe working loads. Accessories, eg slings, clamps etc, should be similarly marked. Additionally, you must make sure that: ■ lifting operations are planned, supervised and carried out in a safe manner by people who are competent; ■ where equipment is used for lifting people it is marked accordingly, and it should be safe for such a purpose, eg all necessary precautions have been taken to eliminate or reduce any risk; Lifting equipment at work: A brief guide 2 of 11 pages",
+          "page": 2,
+          "bbox": [
+            178.5827,
+            543.6557,
+            541.4176,
+            801.89
+          ],
+          "section": "What does LOLER require me to do?",
+          "kind": "text",
+          "source_hash": "c15a92d08e2f080590aa5bd6ff545bad0de81faceeaaf4fcdc4431153bb0180a"
+        },
+        {
+          "id": "HSE-INDG474:35a3251a72d1a6",
+          "text": "■ where and when appropriate, lifting equipment (including accessories) is thoroughly examined by a competent person and appropriate action taken regarding subsequent examination/inspection reports (see ‘Thorough examination’ section for details).",
+          "page": 3,
+          "bbox": [
+            178.5827,
+            88.4695999999999,
+            509.0921999999999,
+            135.18959999999993
+          ],
+          "section": "What does LOLER require me to do?",
+          "kind": "text",
+          "source_hash": "b7186fc8b55f88c487c375e1acf92769c550782a2b26a1633945bfe4dbf45501"
+        },
+        {
+          "id": "HSE-INDG474:c0e7168f6ce64f",
+          "text": "What can go wrong? Using lifting equipment can present a number of hazards: ■ people can be hit and injured by: – moving parts; – dropped loads; – unplanned or unintended movement or release of loads; ■ people can be crushed both between moving loads and parts of the machine, walls or other objects; ■ parts of the body can be drawn in or trapped between rollers, belts, chains and pulley drives; ■ lifting equipment or accessories for lifting can become unreliable and develop faults due to poor maintenance, or machines may be used improperly through inexperience or lack of training; ■ parts of the equipment may fail and loads may drop. Safe lifting by machine If you are an employer or a self-employed person providing lifting equipment for use at work, or if you have control of the use of lifting equipment, you must make sure that the work is carried out safely and the right equipment for the task is used. Think about what risks there may be and how they can be managed. For example: ■ damage or deterioration of the equipment or attachments caused by wet, abrasive or corrosive environments; ■ equipment failure; ■ untrained workers planning the lift or using the equipment; ■ trying to move loads that exceed the load limit of the machine; ■ uncontrolled movement of the load or the equipment. Safe lifting needs to be properly planned by a competent person, appropriately supervised and carried out safely taking into account the environment and operating conditions. Any equipment you use must have been properly designed, manufactured and tested. Don’t forget maintenance. Factors you should consider ■",
+          "page": 3,
+          "bbox": [
+            178.5827,
+            159.65559999999994,
+            539.2326999999996,
+            638.4696
+          ],
+          "section": "What can go wrong?",
+          "kind": "text",
+          "source_hash": "1ebc83abc4d04bc3683ed0f2acded3506f2f12bd8cb3de316d319af4d193e2cc"
+        },
+        {
+          "id": "HSE-INDG474:dd7ff2b10c74f5",
+          "text": "What are you lifting and what problems does it present? ■ How heavy is it and is this within the safe limits for the lifting equipment and",
+          "page": 3,
+          "bbox": [
+            178.5827,
+            629.1895999999999,
+            512.7111999999997,
+            651.1895999999999
+          ],
+          "section": "What are you lifting and what problems does it present?",
+          "kind": "text",
+          "source_hash": "6f2d683bf482a77b3f8bf01740b70a878d0b8368f681b86c3908fad3fafa7c23"
+        },
+        {
+          "id": "HSE-INDG474:69ed981ba07390",
+          "text": "Where is its centre of gravity? ■",
+          "page": 3,
+          "bbox": [
+            178.5827,
+            665.1895999999999,
+            316.2532,
+            686.4696
+          ],
+          "section": "Where is its centre of gravity?",
+          "kind": "text",
+          "source_hash": "a375f0d9f45c8ad4a3c80de0ec32156c335db31b13e233c9f0ab1a629c329440"
+        },
+        {
+          "id": "HSE-INDG474:9444f02ec4e2bd",
+          "text": "How will you attach it to the lifting machinery? ■",
+          "page": 3,
+          "bbox": [
+            178.5827,
+            677.1895999999999,
+            386.0712,
+            698.4696
+          ],
+          "section": "How will you attach it to the lifting machinery?",
+          "kind": "text",
+          "source_hash": "f4b10bc842a8923a0d962a22f3ce6fd4ee0c51446054aa947c55878ec9c942d6"
+        },
+        {
+          "id": "HSE-INDG474:50b0102bb74d12",
+          "text": "Who is in control of the lift? ■",
+          "page": 3,
+          "bbox": [
+            178.5827,
+            689.1895999999999,
+            306.23220000000003,
+            710.4696
+          ],
+          "section": "Who is in control of the lift?",
+          "kind": "text",
+          "source_hash": "25b0e0ba6a2f2318ae2c0642e2f066432f4c462020171314097867f65ad495a6"
+        },
+        {
+          "id": "HSE-INDG474:ba80a057f17574",
+          "text": "Could you rehearse the lift if necessary? ■",
+          "page": 3,
+          "bbox": [
+            178.5827,
+            701.1895999999999,
+            360.8922000000001,
+            722.4696
+          ],
+          "section": "Could you rehearse the lift if necessary?",
+          "kind": "text",
+          "source_hash": "7c7a50c823eddc95727cbd195e5f3d5a2bbd54e84f9681c050a5b6f01c234789"
+        },
+        {
+          "id": "HSE-INDG474:cadfb89d8f4857",
+          "text": "Are there any additional risks, eg from high winds or other weather conditions? ■",
+          "page": 3,
+          "bbox": [
+            178.5827,
+            713.1895999999999,
+            526.8741999999999,
+            734.4696
+          ],
+          "section": "Are there any additional risks, eg from high winds or other weather conditions?",
+          "kind": "text",
+          "source_hash": "6ba11683ae52af8b5b9ff5c22250eee0e784471a4681b05bd12e2b26b39c1a7b"
+        },
+        {
+          "id": "HSE-INDG474:6188c6d0431981",
+          "text": "The route of the lift – will the load be lifted over an occupied area? Lifting equipment at work: A brief guide 3 of 11 pages",
+          "page": 3,
+          "bbox": [
+            179.2913,
+            725.1896,
+            541.4176,
+            801.89
+          ],
+          "section": "The route of the lift – will the load be lifted over an occupied area?",
+          "kind": "text",
+          "source_hash": "47860cc5c51c9671a2891d89e0edec6848cf183e54d949121a815926455bc1d8"
+        },
+        {
+          "id": "HSE-INDG474:d24c707b9023ea",
+          "text": "Dos and don’ts of lifting safely Do ■ Use equipment that is marked with its safe working load, which is not overdue for examination, or is new with an EC Declaration of Conformity less than one year old, and was not assembled on site for this lift. ■ Plan the lifting work, identifying the equipment, people and method of lifting. ■ Make sure the load is properly attached to the lifting equipment. If necessary, securely bind the load to prevent it slipping or falling off. ■ Before lifting an unbalanced load, find out its centre of gravity. Raise it a few inches off the ground and pause – there will be little harm if it drops. ■ Use packing to prevent sharp edges of the load from damaging slings and do not allow equipment to be damaged by being dropped, dragged from under loads or subjected to sudden loads. ■ When using jib cranes, make sure any indicators for safe loads are working properly and set correctly for the job and the way the machine is configured. ■ Use outriggers where necessary. ■ When using multi-leg slings make sure the sling angle is taken into account. ■ Have a responsible slinger or banksman and use a recognised signalling system. ■ Check weather conditions where the lift could be affected. ■ Keep the reports of thorough examination as well as any declarations of conformity or test certificates (see ‘Thorough examination’ section). Don’t ■ Use unsuitable equipment, eg makeshift, damaged, badly worn chains shortened with knots, kinked or twisted wire ropes, frayed or rotted fibre ropes. ■ Exceed the safe working load of machinery or accessories like chains, slings and grabs. Remember that the load in the legs of a sling increases as the angle between the legs increases. ■ Lift a load if you doubt its weight or the adequacy of the equipment. Equipment maintenance",
+          "page": 4,
+          "bbox": [
+            178.5827,
+            87.65559999999994,
+            538.9021999999998,
+            519.6556
+          ],
+          "section": "The route of the lift – will the load be lifted over an occupied area?",
+          "kind": "text",
+          "source_hash": "9cfdaaf1855d1c62e42a5bd062fe1c749567ca4ad45dcec497bb337eedd16080"
+        },
+        {
+          "id": "HSE-INDG474:6fb7ac961840f2",
+          "text": "Why is maintenance of equipment important? Lifting equipment must be maintained to ensure it is safe for use. The frequency of maintenance is determined by a number of factors, including: ■ the environment in which it is used; ■ the frequency of use; ■ the consequences of failure; ■ the people using the equipment. Thorough examination The following explains the options under LOLER relating to the requirement for thorough examination of lifting equipment and explains the benefits of having an ‘examination scheme’. However, this does not replace the necessity for operators to carry out checks to lifting equipment and accessories before use. Lifting equipment at work: A brief guide 4 of 11 pages",
+          "page": 4,
+          "bbox": [
+            178.5827,
+            533.2196,
+            541.4176,
+            801.89
+          ],
+          "section": "Why is maintenance of equipment important?",
+          "kind": "text",
+          "source_hash": "64fc83324056e2ab0db4c387b99941a6c6c79305328692535225a77b972cb3a5"
+        },
+        {
+          "id": "HSE-INDG474:abd65470c66a44",
+          "text": "Thorough examination and inspection are key requirements of LOLER. To meet these requirements dutyholders must: ■ ensure lifting equipment (including lifting accessories) exposed to conditions causing deterioration, which could lead to dangerous situations, undergoes regular thorough examination by a competent person; ■ ensure all supplementary inspections, tests and repairs recommended by the competent person are carried out within the timescale stated.",
+          "page": 5,
+          "bbox": [
+            178.5827,
+            89.18959999999993,
+            521.6626999999997,
+            183.18959999999993
+          ],
+          "section": "Why is maintenance of equipment important?",
+          "kind": "text",
+          "source_hash": "566b2ef201efec027a71cb63d3f8f959ba0df60bc89cd7bfc25e1a2cde2739c9"
+        },
+        {
+          "id": "HSE-INDG474:fa816bcb89be60",
+          "text": "What is thorough examination? A thorough examination is a systematic and detailed examination of the lifting equipment by a competent person to detect any deterioration and/or defects that are, or might become, dangerous.",
+          "page": 5,
+          "bbox": [
+            178.5827,
+            197.2195999999999,
+            531.0026999999998,
+            255.18959999999993
+          ],
+          "section": "What is thorough examination?",
+          "kind": "text",
+          "source_hash": "1a919c9c759238f0973f05a69b6ee77be7bb6e2457bd3122d84ead6a4999d96c"
+        },
+        {
+          "id": "HSE-INDG474:9c5e1b37491021",
+          "text": "Who is a ‘competent person’? A competent person: ■ should have enough appropriate practical and theoretical knowledge and experience of the lifting equipment so that they can detect defects or weaknesses, and assess how important they are in relation to the safety and continued use of the equipment; ■ should not normally be the same person who performs routine maintenance unless the level of risk of injury in the event of equipment failure is small. Having a second person carrying out the thorough examination means a different person reviewing the safety of the equipment rather than the maintenance person assessing their own work; ■ should be sufficiently independent and impartial to make objective decisions; ■ may be employed by a separate company, or selected by an employer from members of their own staff.",
+          "page": 5,
+          "bbox": [
+            178.5827,
+            269.2195999999999,
+            536.6391999999998,
+            459.1896
+          ],
+          "section": "Who is a ‘competent person’?",
+          "kind": "text",
+          "source_hash": "d18b3747a2e23870c09870d24664cfca9dc5a6e456cde1d3245a26e586d61e00"
+        },
+        {
+          "id": "HSE-INDG474:3722655fd34307",
+          "text": "How often must lifting equipment and accessories be thoroughly examined? You must have lifting equipment thoroughly examined: ■ before using it for the first time – unless the equipment has an EC Declaration of Conformity less than one year old and was not assembled on site. If it was assembled on site it must be examined by a competent person to establish the assembly was correct and safe, eg a lift installed in a building; ■ after assembly and before use at each location for equipment that requires assembly or installation before use, eg tower cranes; ■ regularly in service – all lifting equipment deteriorates in use and should be thoroughly examined so that deterioration can be detected in sufficient time to allow remedial action to be taken. Deterioration can occur more quickly in certain conditions such as wet, abrasive or corrosive environments, and this equipment may need to be thoroughly examined more frequently. You have a choice. You can arrange for the thorough examination to be carried out either: – at regular intervals: at least every six months for lifting accessories and equipment used to lift people; and at least every 12 months for other lifting equipment (as in Table 1); or – in accordance with an examination scheme drawn up by a competent person. The competent person will determine the level of thorough examination required based on an assessment of the risks; ■ following ‘exceptional circumstances’ – eg if it is damaged or fails; after an accident or dangerous occurrence; following a substantial or significant modification or repair; if it is out of use for long periods; or if there is a major change in how it is used which is likely to affect its integrity. Lifting equipment at work: A brief guide 5 of 11 pages",
+          "page": 5,
+          "bbox": [
+            178.5826,
+            473.2196,
+            541.4527,
+            801.89
+          ],
+          "section": "How often must lifting equipment and accessories be thoroughly examined?",
+          "kind": "text",
+          "source_hash": "0fa67e2b3d4863d021402b8344b3f3bcab7334ab75343a20df8d1c605c8cbeda"
+        },
+        {
+          "id": "HSE-INDG474:fd37085e7a40ad",
+          "text": "Table 1 In-service examination periods (maximum period where no examination scheme exists) Type of equipment 6 months 12 months 3 Accessory for lifting 3 Equipment used to lift people 3 All other lifting equipment",
+          "page": 6,
+          "bbox": [
+            178.5827,
+            101.9745999999999,
+            540.9654999999997,
+            218.9745999999999
+          ],
+          "section": "How often must lifting equipment and accessories be thoroughly examined?",
+          "kind": "text",
+          "source_hash": "7840944eb96642383cd1c45de3b805cb25a8b42a2b2107afc252418883f6f916"
+        },
+        {
+          "id": "HSE-INDG474:2dfa24f337c1c7",
+          "text": "What is an examination scheme? An examination scheme involves a thorough examination and would include a detailed schedule of checks, appropriate examination techniques and testing requirements drawn up to suit the operating conditions of a specific item of lifting equipment. This can help ensure that the resources you spend more accurately reflect the level of risk. The examination scheme: ■ should identify the parts of the lifting equipment to be thoroughly examined; ■ can cover a number of similar items subject to the same operating conditions, eg lifting accessories which are sufficiently similar in age and subjected to similar amounts of use; ■ may often specify periods that are different (longer or shorter) from the ‘periodic’ examination intervals (ie six or 12 months), but a longer period must be based on a rigorous assessment of the risks; ■ can be drawn up by the user, owner, manufacturer or some other independent person, as long as they have the necessary competence; ■ should be reviewed regularly, during each thorough examination and after any event that may alter the risks associated with the lifting equipment. You must inform the competent person of any incidents that may affect the risks associated with the use of the equipment and of any recent or imminent changes in the use of the lifting equipment which may affect the examination scheme.",
+          "page": 6,
+          "bbox": [
+            178.5828,
+            255.65559999999994,
+            539.4192999999998,
+            519.1895999999999
+          ],
+          "section": "What is an examination scheme?",
+          "kind": "text",
+          "source_hash": "c2e3cf5f36cd4fc98a7a61eb26f3d8a9f2296427181c3dc5a9810ccad625efd9"
+        },
+        {
+          "id": "HSE-INDG474:2602ecbe99ac45",
+          "text": "When should lifting equipment be inspected? Under LOLER, lifting equipment may also need to be inspected at suitable intervals between thorough examinations. This is usually where your risk assessment has identified a significant risk from the use of the equipment. If they are required: ■ the scope and frequency will depend on the opinion of the competent person; ■ most manufacturers of lifting equipment can provide a guide on how often inspections should take place; ■ inspections would normally include visual and functional checks; ■ inspections should be regular (eg weekly, monthly or quarterly) and they are normally carried out on machinery (eg cranes). Lifting accessories such as chains or slings will not normally require an inspection as long as they receive a thorough examination at the appropriate interval and a proper pre-use check; ■ the schedule of inspections should be included in any examination scheme.",
+          "page": 6,
+          "bbox": [
+            178.5828,
+            533.2196,
+            538.9242999999998,
+            711.1895999999999
+          ],
+          "section": "When should lifting equipment be inspected?",
+          "kind": "text",
+          "source_hash": "8e706429ac9db685ad5969af82245fae5ef9dc6045fe2738c305219f81c20a4c"
+        },
+        {
+          "id": "HSE-INDG474:e896ab9624fd22",
+          "text": "Do I need to have the non-lifting parts of the equipment inspected? Yes. PUWER requires all work equipment that is exposed to conditions causing deterioration which may result in dangerous situations to be inspected. For some lifting equipment, such as forklift trucks, you will need to inspect both the distinct Lifting equipment at work: A brief guide 6 of 11 pages",
+          "page": 6,
+          "bbox": [
+            178.5828,
+            725.2196,
+            541.4176,
+            801.89
+          ],
+          "section": "Do I need to have the non-lifting parts of the equipment inspected?",
+          "kind": "text",
+          "source_hash": "c8007ad0a5aefc97b0921a3362c278db103814830ab33392fdd5cff2f283479c"
+        },
+        {
+          "id": "HSE-INDG474:9d195bec5d8df3",
+          "text": "lifting elements as well as the non-lifting elements. Using a forklift truck as an example: ■ the thorough examinations and supplementary inspections (where required) will be carried out under LOLER and limited to the lifting mechanism (eg the chains and forks); ■ inspection under PUWER will be limited to the non-lifting parts such as the brakes, lights and fall-over protection; ■ the maintenance of both the lifting and non-lifting parts of the truck will be carried out under PUWER. In cases like these, the LOLER and PUWER inspection procedures can be combined if appropriate. Your competent person can advise you on this also; see ‘Further information’. There may also be times when additional checks are required, for example some mobile equipment may require an MOT certificate to allow it to be driven on roads. Neither a LOLER thorough examination nor a PUWER inspection would serve the same purpose or remove this need. Are thorough examinations or inspections the same as routine",
+          "page": 7,
+          "bbox": [
+            178.5827,
+            89.18959999999993,
+            537.7611999999998,
+            339.2196
+          ],
+          "section": "Do I need to have the non-lifting parts of the equipment inspected?",
+          "kind": "text",
+          "source_hash": "6723e6a55819341a900a74b0e56fc9da3f0d8fe86a8548840ebfa3a565a7b699"
+        },
+        {
+          "id": "HSE-INDG474:1d53c2a883b413",
+          "text": "maintenance? No. Routine maintenance typically involves checking and replacing worn or damaged parts, lubrication, replacing time-expired components, topping up fluid levels and making routine adjustments. This is to ensure the equipment continues to operate as intended and risks associated with wear or deterioration are avoided. Thorough examination may indicate areas of poor maintenance, but is not intended to replace it. You should not wait for the results of a thorough examination before carrying out maintenance on your lifting equipment. Maintenance is a requirement under PUWER and applies to all work equipment, including lifting equipment.",
+          "page": 7,
+          "bbox": [
+            178.5827,
+            341.2196,
+            537.7926999999996,
+            483.1896
+          ],
+          "section": "maintenance?",
+          "kind": "text",
+          "source_hash": "255c7add5982095800664b29974aaa96f127d653616d24ddf70e968d5ce7826b"
+        },
+        {
+          "id": "HSE-INDG474:395c7d1f9b15f9",
+          "text": "Do I need to keep records? Yes. You must keep records of all thorough examinations and inspections for all your lifting equipment (see Table 2). The competent person must provide you with a written report of thorough examination and any inspections or tests they do. The report will identify if there are defects and what you must do to put them right. Schedule 1 of LOLER1 sets out what information must be in the report. Table 2 Record-keeping Type of examination or inspection How long to keep records Thorough examination before first use. Lifting equipment – the EC Declaration of Conformity should be retained until the employer ceases to use the lifting equipment. Lifting accessories – for two years. Lifting equipment at work: A brief guide 7 of 11 pages",
+          "page": 7,
+          "bbox": [
+            178.5827,
+            497.2196,
+            541.4176,
+            801.89
+          ],
+          "section": "Do I need to keep records?",
+          "kind": "text",
+          "source_hash": "fe65fa046286c9c28296c6a6310bfb2fa5a26bac8f567a2cf4047478cd598e80"
+        },
+        {
+          "id": "HSE-INDG474:3d781b23667ca9",
+          "text": "Thorough examination before use where Until the equipment is no longer in use at the safety of the equipment depends on the the place where it was installed/assembled. installation conditions. In-service thorough examination (six- Until the next report is made or two years, monthly, 12-monthly or examination whichever is the later. scheme). In-service inspections/tests. Until the next report is made.",
+          "page": 8,
+          "bbox": [
+            184.502,
+            89.9745999999999,
+            535.2102,
+            194.9745999999999
+          ],
+          "section": "Do I need to keep records?",
+          "kind": "text",
+          "source_hash": "acb759652be84c746e5a239f90685174b037f9eaac1f63343126b8cf3cb43583"
+        },
+        {
+          "id": "HSE-INDG474:0d429fc6b74384",
+          "text": "What happens if defects are found in the lifting equipment? ■ If the competent person finds a defect with the lifting equipment or accessory during the thorough examination and/or inspection which in their opinion is, or could become, a danger to people, they must tell you and confirm this in the report of thorough examination/inspection. ■ If the competent person discovers a defect that involves an existing or imminent risk of serious personal injury, they must tell you immediately and send a copy of the report to the relevant enforcing authority (usually HSE or the local authority), even if the defects are remedied immediately. A competent person who fails to report a defect, simply because it has been remedied on the spot, is disguising a potentially dangerous situation. ■ You must take action to rectify any defect you are told about. If you are notified of a serious and significant defect you must immediately take the lifting equipment out of service until the defect has been put right. If you do not, you will be breaking the law. ■ For defects that need to be rectified within a certain timescale, you must repair or replace the defective equipment within the specified time, and not use it after that time unless the defect has been satisfactorily put right. Other duties You have additional duties under other health and safety laws. For example, you have a duty under the Management of Health and Safety at Work Regulations 1999 to carry out a risk assessment (see HSE’s website at www.hse.gov.uk/simple-health-safety/manage.htm). You must consult your employees (either directly or via safety representatives) in good time on health and safety matters. Issues you must consult employees on include: ■ risks arising from their work; ■ proposals to manage and/or control these risks; ■ the best ways of providing information and training. Employers can ask employees and their representatives what they think the hazards are, as they may notice things that are not obvious and may have some good, practical ideas on how to control the risks. See the worker involvement website for more information on consulting employees (www.hse.gov.uk/involvement). Employees Employees have general legal duties to take reasonable care of themselves and others who may be affected by their actions, and to cooperate with their employer to enable their health and safety duties and requirements to be complied with. Lifting equipment at work: A brief guide 8 of 11 pages",
+          "page": 8,
+          "bbox": [
+            178.5827,
+            221.2195999999999,
+            541.4426999999995,
+            801.89
+          ],
+          "section": "What happens if defects are found in the lifting equipment?",
+          "kind": "text",
+          "source_hash": "6ae5a88f83b639003bb6d2f247abe8d7bd0a4fdc4ff098a21f8de3f095262362"
+        },
+        {
+          "id": "HSE-INDG474:a517c054362ccc",
+          "text": "For an employee, or those working under someone else’s control, the law says they must: ■ report any safety hazard they identify to their employer; ■ use the equipment and safety devices supplied or given to them properly, in accordance with any training and instructions (unless they think that would be unsafe, in which case they should seek further instructions before continuing). Lifting equipment at work: A brief guide 9 of 11 pages",
+          "page": 9,
+          "bbox": [
+            179.2913,
+            89.18959999999993,
+            541.4176,
+            801.89
+          ],
+          "section": "What happens if defects are found in the lifting equipment?",
+          "kind": "text",
+          "source_hash": "5a7faed22702d0b4db277aa72323e7b3f50f1ca6a7e5149fc3f1cd20f85b5aeb"
+        },
+        {
+          "id": "HSE-INDG474:8b71ca141143a6",
+          "text": "References 1 Safe use of lifting equipment. Lifting Operations and Lifting Equipment Regulations 1998. Approved Code of Practice and guidance L113 HSE 1998 www.hse.gov.uk/pubns/books/l113.htm 2 Providing and using work equipment safely: A brief guide Leaflet INDG291(rev1) HSE 2013 www.hse.gov.uk/pubns/indg291.htm Further reading Thorough examination and testing of lifts: Simple guidance for lift owners Leaflet INDG339(rev1) HSE 2008 www.hse.gov.uk/pubns/indg339.htm Safe use of work equipment. Provision and Use of Work Equipment Regulations 1998. Approved Code of Practice and guidance L22 (Fourth edition) HSE 2014 www.hse.gov.uk/pubns/books/l22.htm Workplace health, safety and welfare: A short guide for managers Leaflet INDG244(rev2) HSE 2007 www.hse.gov.uk/pubns/indg244.htm Risk assessment: A brief guide to controlling risks in the workplace Leaflet INDG163(rev4) HSE 2014 www.hse.gov.uk/pubns/indg163.htm How the Lifting Operations and Lifting Equipment Regulations apply to health and social care Health Services Information Sheet HSIS4(rev1) HSE 2012 www.hse.gov.uk/pubns/hsis4.htm A number of industry associations have also produced guidance on thorough examinations, including the British Industrial Truck Association (BITA) (www.bita.org.uk), the Fork Lift Truck Association (FLTA) (www.fork-truck.org.uk), the Society of Operations Engineers (SOE) (www.soe.org.uk) (vehicle tail lifts) and the Safety Assessment Federation (SAFed) (www.safed.co.uk). Guidance on the safe use of lifting equipment has also been produced by the Lifting Equipment Engineers’ Association (LEEA) (www.leea.co.uk), the International Powered Access Federation (IPAF) (www.ipaf.org) and the Construction Planthire Association (CPA) (www.cpa.uk.net). You can find further information on their websites. Lifting equipment at work: A brief guide 10 of 11 pages",
+          "page": 10,
+          "bbox": [
+            179.2913,
+            87.65559999999994,
+            541.4176,
+            801.89
+          ],
+          "section": "What happens if defects are found in the lifting equipment?",
+          "kind": "text",
+          "source_hash": "8dab963366299fc4c430cf0b63c6c9ec1f01f7a7c7bcdf710b844f06e456ab46"
+        },
+        {
+          "id": "HSE-INDG474:77c2427f95beb7",
+          "text": "Further information For information about health and safety, or to report inconsistencies or inaccuracies in this guidance, visit www.hse.gov.uk/. You can view HSE guidance online and order priced publications from the website. HSE priced publications are also available from bookshops. This guidance is issued by the Health and Safety Executive. Following the guidance is not compulsory, unless specifically stated, and you are free to take other action. But if you do follow the guidance you will normally be doing enough to comply with the law. Health and safety inspectors seek to secure compliance with the law and may refer to this guidance. This leaflet is available at www.hse.gov.uk/pubns/indg474.htm © Crown copyright If you wish to reuse this information visit www.hse.gov.uk/ copyright.htm for details. First published 04/17 Published by the Health and Safety Executive INDG474 04/17 11 of 11 pages",
+          "page": 11,
+          "bbox": [
+            178.5827,
+            87.65559999999994,
+            541.4176,
+            801.89
+          ],
+          "section": "What happens if defects are found in the lifting equipment?",
+          "kind": "text",
+          "source_hash": "d83975911bb01d8f7020e4b349e99616efabe152b7b38ab6df314b1ca2c5d45f"
+        }
+      ],
+      "extracted_at": "2026-11-19T08:19:11.971169+00:00",
+      "scope_note": "公开资料用于检索方法演示；保持原发布机构、地域和版本，未经现场确认不转换为本地运维要求。"
+    }
+  ]
+}

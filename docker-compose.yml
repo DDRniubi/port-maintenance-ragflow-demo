@@ -1,0 +1,21 @@
+name: port-maintenance-demo
+services:
+  comparison:
+    build: .
+    ports:
+      - "127.0.0.1:8771:8771"
+    environment:
+      RAGFLOW_BASE_URL: ${RAGFLOW_BASE_URL:-http://host.docker.internal:8780}
+      RAGFLOW_API_KEY: ${RAGFLOW_API_KEY:-}
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    volumes:
+      - demo-outputs:/repo/app/outputs
+      - demo-private:/repo/app/private
+      - ./app/models:/repo/app/models
+      - ./app/graphrag_manual_demo/source:/repo/app/graphrag_manual_demo/source:ro
+    restart: unless-stopped
+volumes:
+  demo-outputs:
+  demo-private:

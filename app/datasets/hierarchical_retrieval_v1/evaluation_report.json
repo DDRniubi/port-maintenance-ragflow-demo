@@ -1,0 +1,348 @@
+{
+  "created_at": "2026-11-19T08:38:00.587655+00:00",
+  "fingerprint": "9ea567719ed95d416ef1124340dca15491d8810cbf55ee815c743171f57aa827",
+  "notice": "开发检索问题集；验证证据召回和边界，不是独立盲测、现场准确率或生成答案正确率。预期来源人工依据公开原文登记。",
+  "ranker": "local-bm25-coverage-rrf-rules-v1",
+  "model_api_calls": 0,
+  "total": 12,
+  "passed": 12,
+  "cases": [
+    {
+      "label": "月检记录的保存",
+      "question": "起重机 monthly inspection records 应保存多久？",
+      "passed": true,
+      "expected_documents": [
+        "OSHA-1917-45"
+      ],
+      "actual_documents": [
+        "OSHA-1917-45",
+        "OSHA-1917-50"
+      ],
+      "expected_terms": [
+        "six months"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 110.46,
+      "evidence_ids": [
+        "OSHA-1917-45:c8f9b2d3f9145a",
+        "OSHA-1917-50:353ffb31e8ad4d",
+        "OSHA-1917-45:11dc01f4eaeafd",
+        "OSHA-1917-45:532165acb81d5c",
+        "OSHA-1917-45:fe7f89cd76f32e",
+        "OSHA-1917-45:207ac6b80a940c"
+      ]
+    },
+    {
+      "label": "认证与日常维护",
+      "question": "Certification 是否可以代替全年 normal operational inspection and maintenance？",
+      "passed": true,
+      "expected_documents": [
+        "OSHA-1917-50"
+      ],
+      "actual_documents": [
+        "OSHA-1917-45",
+        "OSHA-1917-50"
+      ],
+      "expected_terms": [
+        "substitute"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 103.03,
+      "evidence_ids": [
+        "OSHA-1917-50:13fcdb63cad3d3",
+        "OSHA-1917-50:83147ef3c8fbe0",
+        "OSHA-1917-45:4a8a179e02be69",
+        "OSHA-1917-50:2c84f995abc15b",
+        "OSHA-1917-50:31de56bf184193",
+        "OSHA-1917-50:1ed8cebcdfa7bd"
+      ]
+    },
+    {
+      "label": "跨来源检查记录",
+      "question": "inspection records 检查记录与报告应如何保存？",
+      "passed": true,
+      "expected_documents": [
+        "HSE-INDG474",
+        "OSHA-1917-45"
+      ],
+      "actual_documents": [
+        "FB-6E6F1981BCBC",
+        "HSE-INDG474",
+        "OSHA-1917-45"
+      ],
+      "expected_terms": [
+        "record"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 111.69,
+      "evidence_ids": [
+        "feedback:FB-6E6F1981BCBC",
+        "HSE-INDG474:395c7d1f9b15f9",
+        "OSHA-1917-45:11dc01f4eaeafd",
+        "OSHA-1917-45:c8f9b2d3f9145a",
+        "HSE-INDG474:35a3251a72d1a6",
+        "HSE-INDG474:3d781b23667ca9"
+      ]
+    },
+    {
+      "label": "年检与四年试验",
+      "question": "crane derrick annual examination 和 quadrennial test 如何区分？",
+      "passed": true,
+      "expected_documents": [
+        "OSHA-1917-50"
+      ],
+      "actual_documents": [
+        "OSHA-1917-45",
+        "OSHA-1917-50"
+      ],
+      "expected_terms": [
+        "annually"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 103.52,
+      "evidence_ids": [
+        "OSHA-1917-50:353ffb31e8ad4d",
+        "OSHA-1917-50:72e92e93f6a8cf",
+        "OSHA-1917-50:2c84f995abc15b",
+        "OSHA-1917-50:6b0544bdd0f63c",
+        "OSHA-1917-50:31de56bf184193",
+        "OSHA-1917-45:fe7f89cd76f32e"
+      ]
+    },
+    {
+      "label": "钢丝绳润滑",
+      "question": "钢丝绳 lubrication 的作用有哪些？",
+      "passed": true,
+      "expected_documents": [
+        "usace-wire-rope-controlled-excerpt"
+      ],
+      "actual_documents": [
+        "usace-wire-rope-controlled-excerpt"
+      ],
+      "expected_terms": [
+        "friction"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 107.65,
+      "evidence_ids": [
+        "p136-text-y104-x72",
+        "p136-text-y264-x72",
+        "p121-text-y576-x72",
+        "p121-text-y160-x72",
+        "p124-caption-figure-8-2",
+        "p124-text-y576-x72"
+      ]
+    },
+    {
+      "label": "英国起重设备维护",
+      "question": "Does thorough examination replace maintenance of lifting equipment?",
+      "passed": true,
+      "expected_documents": [
+        "HSE-INDG474"
+      ],
+      "actual_documents": [
+        "HSE-INDG474"
+      ],
+      "expected_terms": [
+        "maintenance"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 102.69,
+      "evidence_ids": [
+        "HSE-INDG474:6fb7ac961840f2",
+        "HSE-INDG474:1d53c2a883b413",
+        "HSE-INDG474:9c5e1b37491021",
+        "HSE-INDG474:9d195bec5d8df3",
+        "HSE-INDG474:d24c707b9023ea",
+        "HSE-INDG474:0d429fc6b74384"
+      ]
+    },
+    {
+      "label": "证书可供检查",
+      "question": "Certificates inspection test records available for inspection",
+      "passed": true,
+      "expected_documents": [
+        "OSHA-1917-50"
+      ],
+      "actual_documents": [
+        "OSHA-1917-50"
+      ],
+      "expected_terms": [
+        "certificates"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 107.11,
+      "evidence_ids": [
+        "OSHA-1917-50:1ed8cebcdfa7bd",
+        "OSHA-1917-50:353ffb31e8ad4d",
+        "OSHA-1917-50:2c84f995abc15b",
+        "OSHA-1917-50:2867dfec965540",
+        "OSHA-1917-50:bd524b91d1ec54",
+        "OSHA-1917-50:6b0544bdd0f63c"
+      ]
+    },
+    {
+      "label": "载荷标识",
+      "question": "crane rated loads plainly marked manufacturer ratings",
+      "passed": true,
+      "expected_documents": [
+        "OSHA-1917-45"
+      ],
+      "actual_documents": [
+        "OSHA-1917-45",
+        "OSHA-1917-50"
+      ],
+      "expected_terms": [
+        "rated"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 108.67,
+      "evidence_ids": [
+        "OSHA-1917-45:476dab9f8b898e",
+        "OSHA-1917-45:ac873625aff502",
+        "OSHA-1917-50:cd362ed2ccee60",
+        "OSHA-1917-45:71a208b2dce686",
+        "OSHA-1917-45:b789fdbbbd5d6f",
+        "OSHA-1917-45:517900fedf4fbe"
+      ]
+    },
+    {
+      "label": "损坏绳索",
+      "question": "wire rope broken wires inspection",
+      "passed": true,
+      "expected_documents": [
+        "usace-wire-rope-controlled-excerpt"
+      ],
+      "actual_documents": [
+        "usace-wire-rope-controlled-excerpt"
+      ],
+      "expected_terms": [
+        "broken"
+      ],
+      "phrase_hit": true,
+      "elapsed_ms": 105.75,
+      "evidence_ids": [
+        "p131-text-y392-x72",
+        "p124-text-y128-x72",
+        "p124-caption-figure-8-2",
+        "p124-text-y80-x72",
+        "p121-text-y128-x72",
+        "p121-text-y160-x72"
+      ]
+    },
+    {
+      "label": "不存在的设备代码",
+      "question": "QC-UNKNOWN-987 的检查记录是什么？",
+      "passed": true,
+      "expected_documents": [],
+      "actual_documents": [],
+      "expected_terms": [],
+      "phrase_hit": true,
+      "elapsed_ms": 102.71,
+      "evidence_ids": []
+    },
+    {
+      "label": "范围内没有该主题",
+      "question": "反应堆中子吸收截面计算",
+      "passed": true,
+      "expected_documents": [],
+      "actual_documents": [],
+      "expected_terms": [],
+      "phrase_hit": true,
+      "elapsed_ms": 103.79,
+      "evidence_ids": []
+    },
+    {
+      "label": "空范围不会越界补充",
+      "question": "wire rope lubrication friction",
+      "passed": true,
+      "expected_documents": [],
+      "actual_documents": [],
+      "expected_terms": [],
+      "phrase_hit": true,
+      "elapsed_ms": 103.58,
+      "evidence_ids": []
+    }
+  ],
+  "feedback": {
+    "notice": "受控算法测试：临时测试候选，不写入正式知识库；分数由真实本地规则计算，不是模型返回分数。",
+    "question": "wire rope inspection records signed dated reports",
+    "weight": 0.2,
+    "manual_relevance": 0.70118,
+    "rows": [
+      {
+        "label": "适用反馈",
+        "eligible": true,
+        "boost": true,
+        "reason": "设备、问题与引用版本适用",
+        "relevance": 0.70118,
+        "lambda_zero": 0.70118,
+        "weighted": 0.841416,
+        "passed": true
+      },
+      {
+        "label": "其他设备",
+        "eligible": false,
+        "boost": false,
+        "reason": "设备范围不匹配",
+        "relevance": 0.70118,
+        "lambda_zero": null,
+        "weighted": null,
+        "passed": true
+      },
+      {
+        "label": "原文已更新",
+        "eligible": false,
+        "boost": false,
+        "reason": "引用原文已变更，旧反馈失效",
+        "relevance": 0.70118,
+        "lambda_zero": null,
+        "weighted": null,
+        "passed": true
+      },
+      {
+        "label": "版本不匹配",
+        "eligible": false,
+        "boost": false,
+        "reason": "指定适用版本不匹配",
+        "relevance": 0.70118,
+        "lambda_zero": null,
+        "weighted": null,
+        "passed": true
+      },
+      {
+        "label": "问题无关",
+        "eligible": false,
+        "boost": false,
+        "reason": "问题范围不相容",
+        "relevance": 0.70118,
+        "lambda_zero": null,
+        "weighted": null,
+        "passed": true
+      },
+      {
+        "label": "范围未登记",
+        "eligible": true,
+        "boost": false,
+        "reason": "设备适用范围尚未明确，不额外加权",
+        "relevance": 0.70118,
+        "lambda_zero": 0.70118,
+        "weighted": 0.70118,
+        "passed": true
+      },
+      {
+        "label": "无关反馈不填满预留名额",
+        "eligible": false,
+        "boost": false,
+        "relevance": 0,
+        "lambda_zero": null,
+        "weighted": null,
+        "reason": "先检查相关性阈值，再计算加权；不强行填满预留名额",
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "formula": "final = relevance × (1 + λ)，仅对通过范围和阈值的适用反馈生效"
+  },
+  "all_passed": true
+}

@@ -1,0 +1,4 @@
+DEMO ONLY：原生页面上传校验
+资料编号：NATIVE-UPLOAD-CHECK
+本文件用于验证 RAGFlow 原生上传与解析。
+模拟资料接收标记为 DOCK-NATIVE-READY-27。该标记仅用于本地演示核对。

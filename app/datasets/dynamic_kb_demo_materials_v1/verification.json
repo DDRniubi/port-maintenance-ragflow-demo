@@ -1,0 +1,27 @@
+{
+  "source_unchanged": true,
+  "source_excerpt_pages": 9,
+  "V1_pages": 10,
+  "V2_pages": 10,
+  "V1_source_pages_pixel_identical": true,
+  "changed_package_pages": [
+    6,
+    7
+  ],
+  "unchanged_pages_pixel_identical": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+  ],
+  "old_paragraph_really_removed": true,
+  "new_paragraph_text_extractable": true,
+  "old_caption_really_removed": true,
+  "actual_rag_update_implemented": false,
+  "body_text_on_image_page_unchanged": true,
+  "complete_old_paragraph_logged": true
+}

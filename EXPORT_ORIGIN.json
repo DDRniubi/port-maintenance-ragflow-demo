@@ -1,0 +1,10 @@
+{
+  "exported_on": "2026-11-29",
+  "primary": "custom-ragflow-demo",
+  "includes_native_ui_proxy": true,
+  "live_database_included": false,
+  "credentials_included": false,
+  "copied_runtime_outputs": false,
+  "precomputed_public_vectors": 65,
+  "original_workspace_modified": false
+}

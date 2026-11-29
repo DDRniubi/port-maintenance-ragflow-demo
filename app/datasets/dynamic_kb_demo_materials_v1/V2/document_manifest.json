@@ -1,0 +1,147 @@
+{
+  "doc_id": "usace-wire-rope-controlled-excerpt",
+  "version_id": "V2",
+  "file": "钢丝绳手册摘录_V2_演示修订.pdf",
+  "sha256": "0a115633dd29dc8cde8a15865969fdcd2fbe2a89739d1a6f41867fbd4c65ceee",
+  "pages": 10,
+  "cover_excluded_from_knowledge": true,
+  "official_revision": false,
+  "source": {
+    "title": "Wire Rope for Civil Works Structures",
+    "publisher": "U.S. Army Corps of Engineers",
+    "publication": "EM 1110-2-3200",
+    "date": "2016-11-29",
+    "url": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-3200.pdf",
+    "full_source_sha256": "0fc3c621a60bc402ca34780b46f6d529fc2bba88c075e725d9997389f12b44d2",
+    "full_source_pages": 238,
+    "selected_source_pages": [
+      105,
+      121,
+      124,
+      126,
+      128,
+      131,
+      134,
+      136,
+      211
+    ],
+    "source_excerpt": "source/原手册选页_未修改.pdf",
+    "source_excerpt_sha256": "33ebf362a6b93d9fab58ad80ec9b73e79677076917297f3aa03ef6edfcdd8968",
+    "page_mapping": [
+      {
+        "package_pdf_page": 2,
+        "source_pdf_page": 105,
+        "source_printed_page": "6-3",
+        "topic": "钢丝绳材料费用表"
+      },
+      {
+        "package_pdf_page": 3,
+        "source_pdf_page": 121,
+        "source_printed_page": "8-1",
+        "topic": "第8章 检查与维护"
+      },
+      {
+        "package_pdf_page": 4,
+        "source_pdf_page": 124,
+        "source_printed_page": "8-4",
+        "topic": "断丝类别与图8-2"
+      },
+      {
+        "package_pdf_page": 5,
+        "source_pdf_page": 126,
+        "source_printed_page": "8-6",
+        "topic": "直径测量与磨损检查"
+      },
+      {
+        "package_pdf_page": 6,
+        "source_pdf_page": 128,
+        "source_printed_page": "8-8",
+        "topic": "断丝说明与图8-4"
+      },
+      {
+        "package_pdf_page": 7,
+        "source_pdf_page": 131,
+        "source_printed_page": "8-11",
+        "topic": "检查记录与无损检测"
+      },
+      {
+        "package_pdf_page": 8,
+        "source_pdf_page": 134,
+        "source_printed_page": "8-14",
+        "topic": "滑轮绳槽示意图"
+      },
+      {
+        "package_pdf_page": 9,
+        "source_pdf_page": 136,
+        "source_printed_page": "8-16",
+        "topic": "润滑说明"
+      },
+      {
+        "package_pdf_page": 10,
+        "source_pdf_page": 211,
+        "source_printed_page": "E-1",
+        "topic": "附录E 检查记录表"
+      }
+    ]
+  },
+  "page_nodes": [
+    {
+      "node_id": "usace-source-page-105",
+      "package_pdf_page": 2,
+      "source_pdf_page": 105,
+      "text_sha256": "1eb39ad9331e816c9bd9262ad2196d6a736297da51ca64e831624e6d6886b874"
+    },
+    {
+      "node_id": "usace-source-page-121",
+      "package_pdf_page": 3,
+      "source_pdf_page": 121,
+      "text_sha256": "894fc56e41c4056536322db5eb692c95fe0532f01a27cf4155b1398838b62202"
+    },
+    {
+      "node_id": "usace-source-page-124",
+      "package_pdf_page": 4,
+      "source_pdf_page": 124,
+      "text_sha256": "b57f47cecbe3c223ecd7ae4b99326515202c20e572cf97f687a8240574a75eb8"
+    },
+    {
+      "node_id": "usace-source-page-126",
+      "package_pdf_page": 5,
+      "source_pdf_page": 126,
+      "text_sha256": "5c21eab4685e0da892bd5fe89c829b4d739849489ae5c39c387f606ea0025ad8"
+    },
+    {
+      "node_id": "usace-source-page-128",
+      "package_pdf_page": 6,
+      "source_pdf_page": 128,
+      "text_sha256": "a6a5d98f675d1dc286d41008891f269feeeb2e5cd3f8c4dca5d2d1bf4f304833"
+    },
+    {
+      "node_id": "usace-source-page-131",
+      "package_pdf_page": 7,
+      "source_pdf_page": 131,
+      "text_sha256": "fda55ef2532b8f130431db439a93dd58922f43162871162d3b5f7e0c7da09ede"
+    },
+    {
+      "node_id": "usace-source-page-134",
+      "package_pdf_page": 8,
+      "source_pdf_page": 134,
+      "text_sha256": "7c16178e64c3de478a2384303661bbafdb7fe9fe1350ad51e36d01d405a1d232"
+    },
+    {
+      "node_id": "usace-source-page-136",
+      "package_pdf_page": 9,
+      "source_pdf_page": 136,
+      "text_sha256": "0c393105fafd4d97cafc41a509f2d30c00be76cb6d7502223504faad7dc59316"
+    },
+    {
+      "node_id": "usace-source-page-211",
+      "package_pdf_page": 10,
+      "source_pdf_page": 211,
+      "text_sha256": "0582dd334c091093544f3fe795aa0056312d2cc900e27a2c0b457898638fd767"
+    }
+  ],
+  "changed_nodes": [
+    "usace-p131-inspection-reports-l",
+    "usace-p128-figure-8-4"
+  ]
+}

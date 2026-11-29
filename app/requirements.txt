@@ -1,0 +1,13 @@
+numpy==2.3.5
+Pillow==13.0.0
+pdfplumber==0.11.9
+pypdfium2==5.13.0
+python-docx==1.2.0
+openpyxl==3.1.5
+onnxruntime==1.32.0
+tokenizers==0.23.3
+rapidocr_onnxruntime==1.4.4
+
+# Existing GraphRAG integration; Parquet reader may reuse graphrag_demo/vendor.
+pandas==3.0.1
+pyarrow==25.0.1

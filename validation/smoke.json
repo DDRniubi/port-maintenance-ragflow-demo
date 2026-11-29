@@ -1,0 +1,50 @@
+{
+  "fresh_database": true,
+  "external_model_calls": false,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 28041
+    },
+    {
+      "path": "/api/ragflow?role=reviewer",
+      "status": 200,
+      "keys": [
+        "connection",
+        "documents",
+        "synced",
+        "total",
+        "native_parse",
+        "mode",
+        "api_allowed",
+        "has_qwen_key",
+        "tasks",
+        "controllable_sync_tasks",
+        "summary"
+      ]
+    },
+    {
+      "path": "/api/knowledge/workspace?role=reviewer",
+      "status": 200,
+      "keys": [
+        "documents",
+        "active",
+        "fingerprint",
+        "quality_revision",
+        "drafts",
+        "deleted_drafts",
+        "tasks",
+        "models",
+        "roles",
+        "backups",
+        "audit",
+        "examples"
+      ]
+    },
+    {
+      "path": "/private/connection.json",
+      "status": 403
+    }
+  ]
+}

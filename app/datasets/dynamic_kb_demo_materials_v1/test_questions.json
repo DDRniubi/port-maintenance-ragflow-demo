@@ -1,0 +1,123 @@
+[
+  {
+    "id": "Q01",
+    "query": "手册对钢丝绳目视检查列出了哪些外层钢丝状态？",
+    "versions": [
+      "V1",
+      "V2"
+    ],
+    "source_pdf_pages": [
+      121
+    ],
+    "package_pages": [
+      3
+    ],
+    "expected": "原文涉及断丝、腐蚀、磨粒磨损等；应说明USACE适用范围。",
+    "purpose": "unchanged_text"
+  },
+  {
+    "id": "Q02",
+    "query": "钢丝绳润滑的三个主要作用是什么？",
+    "versions": [
+      "V1",
+      "V2"
+    ],
+    "source_pdf_pages": [
+      136
+    ],
+    "package_pages": [
+      9
+    ],
+    "expected": "减少钢丝之间摩擦，减少经过滑轮或卷筒的磨损，并保护绳芯、内部和外表面免受腐蚀。",
+    "purpose": "unchanged_text"
+  },
+  {
+    "id": "Q03",
+    "query": "当前版本的检查记录说明要求记录哪些信息？",
+    "versions": [
+      "V1",
+      "V2"
+    ],
+    "source_pdf_pages": [
+      131
+    ],
+    "package_pages": [
+      7
+    ],
+    "expected_by_version": {
+      "V1": "原文要求检查报告签名和日期，保留并比较历史记录。",
+      "V2": "仅演示修订：record_id、image_id、source_page、inspector_name、inspection_date、document_version；须标注demo_revision。"
+    },
+    "purpose": "version_sensitive_text"
+  },
+  {
+    "id": "Q04",
+    "query": "演示记录的record_id和document_version分别是什么？",
+    "versions": [
+      "V1",
+      "V2"
+    ],
+    "source_pdf_pages": [
+      131
+    ],
+    "package_pages": [
+      7
+    ],
+    "expected_by_version": {
+      "V1": "资料未提供这些演示字段，不能从V2或模型记忆补答。",
+      "V2": "DEMO-ROPE-002、V2；这是模拟字段，不是官方要求。"
+    },
+    "purpose": "new_knowledge_and_no_answer"
+  },
+  {
+    "id": "Q05",
+    "query": "当前版本中图8-4所在位置的图片来自哪里？请返回图片及来源。",
+    "versions": [
+      "V1",
+      "V2"
+    ],
+    "source_pdf_pages": [
+      128
+    ],
+    "package_pages": [
+      6
+    ],
+    "expected_by_version": {
+      "V1": "原图8-4，Dillon Dam塑料包覆钢丝绳断丝，原PDF物理第128页。",
+      "V2": "演示替图，图片取自原PDF物理第124页图8-2；替换位置仍是演示第6页，不能称为官方图8-4原图。"
+    },
+    "purpose": "image_and_provenance_update"
+  },
+  {
+    "id": "Q06",
+    "query": "材料相对费用表中不同钢丝绳材料的费用如何对比？",
+    "versions": [
+      "V1",
+      "V2"
+    ],
+    "source_pdf_pages": [
+      105
+    ],
+    "package_pages": [
+      2
+    ],
+    "expected": "从表6-1读取原始数值和表头；两个版本应一致。此表为手册中的相对费用资料，不是当前报价。",
+    "purpose": "table_unchanged"
+  },
+  {
+    "id": "Q07",
+    "query": "检查记录表中的1.9和1.10分别填写什么？",
+    "versions": [
+      "V1",
+      "V2"
+    ],
+    "source_pdf_pages": [
+      211
+    ],
+    "package_pages": [
+      10
+    ],
+    "expected": "1.9 Date Inspection，1.10 Inspector；两个版本均不变。",
+    "purpose": "form_unchanged"
+  }
+]

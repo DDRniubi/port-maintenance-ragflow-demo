@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>动态知识库更新演示</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><span class="brand-mark">知</span><span>码头运维 · 知识管理原型</span></div><nav><a href="/guide" target="_blank">操作与讲解指南 ↗</a><button id="reset" class="ghost">开始新一轮 · 回到V1</button></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">动态知识库方案可行性演示</p><h1>更新资料，<br>让答案跟着更新。</h1><p class="intro">以钢丝绳手册为例，展示文字与图片的局部更新、索引复用、版本发布和带来源的回答。</p><div class="flow"><span>查询旧版</span><i>→</i><span>准备更新</span><i>→</i><span>确认并发布</span><i>→</i><span>查询新版</span></div></div>
+<aside class="status-card"><div class="status-top"><span class="live-dot"></span>当前对外查询版本</div><strong id="activeVersion">…</strong><p id="stageStatus">正在读取演示状态</p><div class="small-stats"><span><b id="textCount">—</b> 文本向量</span><span><b id="imageCount">—</b> 图片向量</span><span><b id="nodeCount">—</b> 内容节点</span></div></aside></section>
+<section class="toolbar"><div><label for="mode">千问回答方式</label><select id="mode"><option value="cached">已有真实模型结果 · 不新增调用</option><option value="online">在线调用千问 · 每次生成新答案</option></select></div><p id="modeHint">索引与检索实际执行；回答读取此前真实API结果。</p><span id="busy" role="status" aria-live="polite"></span></section>
+<div id="error" class="error" hidden></div>
+<section class="workspace">
+<aside class="actions">
+<div class="section-label">按顺序操作</div>
+<article class="step"><span class="number">01</span><h2>查询当前知识</h2><p>先看V1怎样回答检查记录问题，留下更新前的结果。</p><label for="preset">演示问题</label><select id="preset"><option value="records">第131页检查记录说明要求哪些信息？</option><option value="new_fields">新增记录编号与版本分别是什么？</option></select><button id="query" class="primary wide">查询当前版本</button><small>发布V2后，保持同一问题再点一次。</small></article>
+<article class="step"><span class="number">02</span><h2>准备V2更新</h2><p>载入已准备的演示修订：改一段检查记录说明，替换一张图片及其图注。</p><button id="stage" class="secondary wide">载入V2并准备索引</button><small>操作后查看右侧修改对照与复用数量。</small></article>
+<article class="step"><span class="number">03</span><h2>确认更新</h2><p>检查变化内容，确认文字、图片和来源已准备完整。此时查询仍使用V1。</p><button id="approve" class="secondary wide">确认更新 · 暂不发布</button><small>可再次点击“查询当前版本”，观察V1保持有效。</small></article>
+<article class="step"><span class="number">04</span><h2>发布V2</h2><p>把已确认的V2设为有效版本，然后重新查询步骤01中的同一问题。</p><button id="publish" class="primary wide">发布V2</button></article>
+<article class="step optional"><span class="number">＋</span><h2>展示图片与出处</h2><p>以当前图8-4位置的图片查询图库，展示检索图片、图注和来源。可分别在V1与V2点击。</p><button id="imageQuery" class="secondary wide">检索当前图片并生成说明</button></article>
+</aside>
+<div class="results">
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">回答与来源</p><h2>同一个问题，更新前后怎样回答</h2></div><span class="tag" id="answerTag">尚未查询</span></div><div id="answers" class="answer-grid"><div class="empty">先点击左侧“查询当前版本”。<br>结果会保留为V1与V2两列，便于直接对照。</div></div></section>
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">更新影响</p><h2>哪些内容重算，哪些继续沿用</h2></div><span id="reuseTag" class="tag">等待准备V2</span></div><div id="reuse"><div class="empty compact">点击“载入V2并准备索引”后，展示本次实际处理统计。</div></div></section>
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">原始资料对照</p><h2>文字、图片与出处的变化</h2></div><div id="pdfLinks"></div></div><div id="revisions" class="revision-grid"></div></section>
+<section class="panel" id="imagePanel" hidden><div class="panel-head"><div><p class="eyebrow">图片检索</p><h2>返回参考图片及当前版本的来源</h2></div></div><div id="imageAnswers" class="answer-grid"></div></section>
+<section class="panel log-panel"><div class="panel-head"><div><p class="eyebrow">运行记录</p><h2>每一步实际执行的操作</h2></div><span id="session" class="muted"></span></div><ol id="events"></ol></section>
+</div></section>
+<footer>材料来自USACE《Wire Rope for Civil Works Structures》的9页选页，另加1页说明封面。V2为受控演示修订。本页展示知识更新与查询链路；现场检测入口及原有GraphRAG演示保持独立。</footer>
+</main><script src="/app.js"></script></body></html>

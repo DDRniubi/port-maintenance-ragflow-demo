@@ -1,0 +1,26 @@
+.workbench-section { padding-top:40px; margin-top:30px; border-top:1px solid var(--line); }
+.workbench-section label { display:block; font-weight:600; font-size:15px; margin:16px 0 7px; }
+.workbench-section select,.workbench-section textarea,.workbench-section input[type=text] { width:100%; padding:11px 13px; font:15px/1.8 "Microsoft YaHei",sans-serif; border:1px solid #bccfd2; border-radius:4px; color:var(--ink); background:white; }
+.workbench-section select { appearance:none; background-image:linear-gradient(45deg,transparent 50%,#527881 50%),linear-gradient(135deg,#527881 50%,transparent 50%); background-position:calc(100% - 18px) 22px,calc(100% - 12px) 22px; background-size:6px 6px; background-repeat:no-repeat; padding-right:35px; }
+.workbench-section textarea { resize:vertical; }
+.workbench-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:22px; align-items:start; margin-top:24px; }
+.workbench-pad { padding:24px; }
+.workbench-section img { max-width:100%; max-height:300px; object-fit:contain; display:block; margin:15px 0; }
+.workbench-section input[type=file] { max-width:100%; font-size:14px; margin:14px 0; }
+#edit-cells input { width:100%; min-width:100px; border:1px solid var(--line); padding:7px; font:14px/1.5 inherit; }
+.edit-actions { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:18px; }
+.edit-actions label { display:flex; gap:8px; align-items:flex-start; font-size:14px; margin:0; }
+.edit-draft { margin-top:24px; }
+.edit-diff-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.edit-diff-pair>div { background:#f4f8f7; padding:16px; min-width:0; }
+.edit-diff-pair pre { white-space:pre-wrap; overflow-wrap:anywhere; font:14px/1.8 "Microsoft YaHei",sans-serif; max-height:300px; overflow:auto; }
+#edit-diff details { border-top:1px solid var(--line); margin-top:20px; padding-top:16px; }
+.rag-answer-text { font-size:16px; line-height:1.95; white-space:pre-wrap; }
+.rag-evidence { padding:18px 0; border-top:1px solid var(--line); }
+.rag-evidence p { font-size:14px; white-space:pre-wrap; overflow-wrap:anywhere; }
+.rag-evidence small { display:block; color:var(--muted); font-size:13px; }
+#rag-database { overflow-wrap:anywhere; }
+.workbench-section button:disabled { opacity:.65; cursor:default; }
+.workbench-section details { margin-top:20px; }
+@media(max-width:900px) { .workbench-grid { grid-template-columns:1fr; } }
+@media(max-width:600px) { .edit-diff-pair { grid-template-columns:1fr; } .workbench-pad { padding:20px; } }

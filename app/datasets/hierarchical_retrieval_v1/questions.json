@@ -1,0 +1,17 @@
+{
+  "notice": "开发检索问题集；验证证据召回和边界，不是独立盲测、现场准确率或生成答案正确率。预期来源人工依据公开原文登记。",
+  "examples": [
+    {"label":"月检记录的保存","question":"起重机 monthly inspection records 应保存多久？","device":"crane","jurisdiction":"US","expected_documents":["OSHA-1917-45"],"expected_terms":["six months"]},
+    {"label":"认证与日常维护","question":"Certification 是否可以代替全年 normal operational inspection and maintenance？","device":"crane","expected_documents":["OSHA-1917-50"],"expected_terms":["substitute"]},
+    {"label":"跨来源检查记录","question":"inspection records 检查记录与报告应如何保存？","device":"all","expected_documents":["OSHA-1917-45","HSE-INDG474"],"expected_terms":["record"]},
+    {"label":"年检与四年试验","question":"crane derrick annual examination 和 quadrennial test 如何区分？","device":"crane","expected_documents":["OSHA-1917-50"],"expected_terms":["annually"]},
+    {"label":"钢丝绳润滑","question":"钢丝绳 lubrication 的作用有哪些？","device":"wire_rope","expected_documents":["usace-wire-rope-controlled-excerpt"],"expected_terms":["friction"]},
+    {"label":"英国起重设备维护","question":"Does thorough examination replace maintenance of lifting equipment?","device":"lifting","jurisdiction":"UK","expected_documents":["HSE-INDG474"],"expected_terms":["maintenance"]},
+    {"label":"证书可供检查","question":"Certificates inspection test records available for inspection","device":"crane","expected_documents":["OSHA-1917-50"],"expected_terms":["certificates"]},
+    {"label":"载荷标识","question":"crane rated loads plainly marked manufacturer ratings","device":"crane","expected_documents":["OSHA-1917-45"],"expected_terms":["rated"]},
+    {"label":"损坏绳索","question":"wire rope broken wires inspection","device":"wire_rope","expected_documents":["usace-wire-rope-controlled-excerpt"],"expected_terms":["broken"]},
+    {"label":"不存在的设备代码","question":"QC-UNKNOWN-987 的检查记录是什么？","device":"crane","expected_empty":true},
+    {"label":"范围内没有该主题","question":"反应堆中子吸收截面计算","device":"lifting","expected_empty":true},
+    {"label":"空范围不会越界补充","question":"wire rope lubrication friction","device":"wire_rope","document_ids":["HSE-INDG474"],"expected_empty":true}
+  ]
+}

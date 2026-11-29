@@ -1,0 +1,60 @@
+{
+  "fresh_database": true,
+  "external_model_calls": false,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 28041
+    },
+    {
+      "path": "/api/ragflow?role=reviewer",
+      "status": 200,
+      "keys": [
+        "connection",
+        "documents",
+        "synced",
+        "total",
+        "native_parse",
+        "mode",
+        "api_allowed",
+        "has_qwen_key",
+        "tasks",
+        "controllable_sync_tasks",
+        "summary"
+      ]
+    },
+    {
+      "path": "/api/knowledge/workspace?role=reviewer",
+      "status": 200,
+      "keys": [
+        "documents",
+        "active",
+        "fingerprint",
+        "quality_revision",
+        "drafts",
+        "deleted_drafts",
+        "tasks",
+        "models",
+        "roles",
+        "backups",
+        "audit",
+        "examples"
+      ]
+    },
+    {
+      "path": "/private/connection.json",
+      "status": 403
+    }
+  ],
+  "unit_tests": {
+    "total": 77,
+    "passed": 77,
+    "failed": 0
+  },
+  "compose_configuration_valid": true,
+  "docker_image_build": "not_run_for_delivery_copy",
+  "full_stack_fresh_deployment": "not_run_for_delivery_copy",
+  "cloud_inference": "not_called_for_delivery_checks",
+  "dependency_environment": "Existing Python 3.12 runtime; existing pyarrow vendor used only as test dependency. Clean installs use requirements.txt."
+}

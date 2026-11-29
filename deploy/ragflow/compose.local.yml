@@ -1,0 +1,243 @@
+name: port-kb-demo-ragflow
+services:
+  infinity:
+    image: infiniflow/infinity:v0.7.5-x64-v3
+    volumes:
+    - infinity_data:/var/infinity
+    - ./infinity_conf.toml:/infinity_conf.toml
+    command:
+    - -f
+    - /infinity_conf.toml
+    env_file: .env
+    mem_limit: 2g
+    ulimits:
+      nofile:
+        soft: 500000
+        hard: 500000
+    networks:
+    - ragflow
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - http://localhost:23820/admin/node/current
+      interval: 10s
+      timeout: 10s
+      retries: 120
+    restart: unless-stopped
+  mysql:
+    image: mysql:8.0.40
+    env_file: .env
+    environment:
+    - MYSQL_ROOT_PASSWORD=${MYSQL_PASSWORD}
+    command:
+    - --max_connections=1000
+    - --character-set-server=utf8mb4
+    - --collation-server=utf8mb4_unicode_ci
+    - --default-authentication-plugin=mysql_native_password
+    - --tls_version=TLSv1.2,TLSv1.3
+    - --init-file=/data/application/init.sql
+    - --binlog_expire_logs_seconds=604800
+    - --innodb-flush-log-at-trx-commit=${MYSQL_FLUSH_LOG_AT_TRX_COMMIT:-1}
+    - --sync-binlog=${MYSQL_SYNC_BINLOG:-1}
+    - --innodb-buffer-pool-size=1G
+    - --innodb-io-capacity=2000
+    - --innodb-io-capacity-max=4000
+    - --innodb-redo-log-capacity=1G
+    volumes:
+    - mysql_data:/var/lib/mysql
+    - ./init.sql:/data/application/init.sql
+    networks:
+    - ragflow
+    healthcheck:
+      test:
+      - CMD
+      - mysqladmin
+      - ping
+      - -uroot
+      - -p${MYSQL_PASSWORD}
+      interval: 1s
+      timeout: 2s
+      retries: 60
+      start_period: 30s
+    restart: unless-stopped
+    mem_limit: 2g
+  minio:
+    image: pgsty/silo:RELEASE.2026-08-06T00-00-00Z
+    command:
+    - server
+    - --console-address
+    - :9001
+    - /data
+    env_file: .env
+    environment:
+    - MINIO_ROOT_USER=${MINIO_USER}
+    - MINIO_ROOT_PASSWORD=${MINIO_PASSWORD}
+    volumes:
+    - minio_data:/data
+    networks:
+    - ragflow
+    restart: unless-stopped
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:9000/minio/health/live
+      interval: 10s
+      timeout: 10s
+      retries: 120
+    mem_limit: 768m
+  kvrocks:
+    image: apache/kvrocks:2.16.0
+    entrypoint:
+    - /bin/sh
+    - /etc/kvrocks/entrypoint.sh
+    user: 0:0
+    env_file: .env
+    volumes:
+    - kvrocks_data:/var/lib/kvrocks
+    - ./kvrocks-entrypoint.sh:/etc/kvrocks/entrypoint.sh:ro
+    networks:
+    - ragflow
+    restart: unless-stopped
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - -a
+      - ${REDIS_PASSWORD}
+      - ping
+      interval: 10s
+      timeout: 10s
+      retries: 120
+    mem_limit: 768m
+  nats:
+    image: nats:2.14.2
+    volumes:
+    - nats_data:/data
+    command: -js -sd /data --http_port 8222
+    env_file: .env
+    networks:
+    - ragflow
+    restart: unless-stopped
+    healthcheck:
+      test:
+      - CMD
+      - nats-server
+      - --health-check
+      interval: 10s
+      timeout: 10s
+      retries: 30
+    mem_limit: 256m
+  clickhouse:
+    image: clickhouse/clickhouse-server:26.5.5.8
+    volumes:
+    - clickhouse_data:/var/lib/clickhouse
+    - ./init-clickhouse.sql:/docker-entrypoint-initdb.d/init.sql
+    env_file: .env
+    environment:
+    - CLICKHOUSE_USER=${CLICKHOUSE_USER:-ragflow}
+    - CLICKHOUSE_PASSWORD=${CLICKHOUSE_PASSWORD:-infini_rag_flow}
+    - CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT=1
+    mem_limit: 1536m
+    ulimits:
+      nofile:
+        soft: 655350
+        hard: 655350
+    healthcheck:
+      test:
+      - CMD
+      - clickhouse-client
+      - --user
+      - ${CLICKHOUSE_USER:-ragflow}
+      - --password
+      - ${CLICKHOUSE_PASSWORD:-infini_rag_flow}
+      - -q
+      - SELECT 1
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 30s
+    networks:
+    - ragflow
+    restart: unless-stopped
+  ragflow-cpu:
+    depends_on:
+      mysql:
+        condition: service_healthy
+      infinity:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+      kvrocks:
+        condition: service_healthy
+      nats:
+        condition: service_healthy
+      clickhouse:
+        condition: service_healthy
+    image: ${RAGFLOW_IMAGE}
+    ulimits:
+      nofile:
+        soft: 65535
+        hard: 65535
+      nproc:
+        soft: 65535
+        hard: 65535
+    command:
+    - --enable-adminserver
+    - --init-superuser
+    volumes:
+    - ./ragflow-logs:/ragflow/logs
+    - ./service_conf.yaml.template:/ragflow/conf/service_conf.yaml.template
+    - ./entrypoint.sh:/ragflow/entrypoint.sh
+    env_file: .env
+    environment:
+    - KVROCKS_HOST=kvrocks
+    - KVROCKS_PORT=6379
+    - GOMEMLIMIT=3GiB
+    - OMP_NUM_THREADS=2
+    networks:
+    - ragflow
+    restart: unless-stopped
+    extra_hosts:
+    - host.docker.internal:host-gateway
+    mem_limit: 4g
+    ports:
+    - 127.0.0.1:8780:80
+    - 127.0.0.1:8782:9380
+    - 127.0.0.1:8783:9381
+volumes:
+  esdata01:
+    driver: local
+  osdata01:
+    driver: local
+  infinity_data:
+    driver: local
+  serenedb_data:
+    driver: local
+  ob_data:
+    driver: local
+  seekdb_data:
+    driver: local
+  vastbase_data:
+    driver: local
+  mysql_data:
+    driver: local
+  minio_data:
+    driver: local
+  redis_data:
+    driver: local
+  kvrocks_data:
+    driver: local
+  tei_data:
+    driver: local
+  kibana_data:
+    driver: local
+  nats_data:
+    driver: local
+  clickhouse_data:
+    driver: local
+networks:
+  ragflow:
+    driver: bridge

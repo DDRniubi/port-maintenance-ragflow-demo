@@ -1,0 +1,73 @@
+[
+  {
+    "change_id": "C01",
+    "node_id": "usace-p131-inspection-reports-l",
+    "type": "text_modified",
+    "package_page": 7,
+    "source_pdf_page": 131,
+    "source_type_v1": "official_excerpt",
+    "source_type_v2": "demo_revision",
+    "old_text": "l. Inspection reports. In addition to planning and carrying out an inspection program, it is necessary to store and analyze the data. Appendix E includes a sample inspection report form. Inspection reports must be signed and dated. They should be kept for the life of the rope and after its replacement. The report data should be compared with previous reports to identify trends. Include a recommendation to include inspection criteria for wire rope in the project O&M manual. Retain inspection records and old version(s) of inspection reports.",
+    "new_text": "l. DEMO ONLY - inspection record amendment (not a USACE revision). For this software test, each demonstration record includes record_id, image_id, source_page, inspector_name, inspection_date and document_version. The sample record_id is DEMO-ROPE-002; document_version is V2. This synthetic paragraph tests text updates and source tracing only. Technical thresholds elsewhere in the source remain unchanged.",
+    "expected_affected": [
+      "paragraph text",
+      "paragraph embedding",
+      "dependent chapter/document summaries if they use this paragraph"
+    ],
+    "unchanged": [
+      "all other source paragraphs",
+      "tables",
+      "unrelated images"
+    ],
+    "muted_text_operations": [
+      358,
+      362,
+      366,
+      370,
+      374,
+      377,
+      379,
+      382,
+      386,
+      389,
+      393,
+      396,
+      398,
+      402,
+      406,
+      409,
+      413,
+      417,
+      420
+    ]
+  },
+  {
+    "change_id": "C02",
+    "node_id": "usace-p128-figure-8-4",
+    "type": "image_and_caption_replaced",
+    "package_page": 6,
+    "source_pdf_page": 128,
+    "replacement_image_source_pdf_page": 124,
+    "replacement_image_source_figure": "8-2",
+    "source_type_v2": "demo_revision",
+    "old_display_sha256": "9b0129e006508d11da2e7a36c442f535fb72c168e4dab83e40beb91b96ee2b3e",
+    "new_display_sha256": "fbda41780d70e9793a238e7e8b589c6e55d5c83b7d78fd0f88a99ac878133924",
+    "old_caption": "Figure 8-4. Dillon Dam - Plastic Coated Wire Rope Showing Broken Wires.",
+    "new_caption": "DEMO replacement at Figure 8-4 slot: broken-wire image from original Figure 8-2.",
+    "expected_affected": [
+      "image/OCR/description/visual embedding",
+      "caption text and embedding",
+      "summaries using changed image/caption"
+    ],
+    "unchanged": [
+      "body text on source p128",
+      "other source images and tables"
+    ],
+    "muted_caption_operations": [
+      273,
+      277,
+      281,
+      284
+    ]
+  }
+]

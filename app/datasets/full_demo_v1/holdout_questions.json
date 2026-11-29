@@ -1,0 +1,19 @@
+{
+ "notice":"本轮冻结的公开资料留出问题，用于比较检索方式；由开发者编制，非现场独立测评。未据结果改写预期答案。",
+ "cases":[
+  {"name":"月检记录中文改写","question":"月度检查记录至少留存几个月？","device":"crane","jurisdiction":"US","expected":["OSHA-1917-45"],"terms":["six months"]},
+  {"name":"认证不能替代保养","question":"已拿到 certification 后，是不是就不用 normal maintenance 了？","device":"crane","jurisdiction":"US","expected":["OSHA-1917-50"],"terms":["substitute"]},
+  {"name":"年度检查","question":"How often must cranes be examined annually and tested quadrennially?","device":"crane","jurisdiction":"US","expected":["OSHA-1917-50"],"terms":["annually"]},
+  {"name":"公开来源维护指南","question":"Should equipment be maintained even if a thorough examination has been completed?","device":"lifting","jurisdiction":"UK","expected":["HSE-INDG474","DEMO-SCAN"],"terms":["maintenance"]},
+  {"name":"模拟读数的单位","question":"模拟 Excel 记录中的 readout 是米还是毫米？","device":"crane","jurisdiction":"DEMO","expected":["DEMO-EXCEL"],"terms":["mm"]},
+  {"name":"模拟检查人字段","question":"软件样例里 inspector_name 和 inspection_date 表示什么记录字段？","device":"crane","jurisdiction":"DEMO","expected":["DEMO-WORD","DEMO-EXCEL"],"terms":["inspector_name"]},
+  {"name":"保留签名记录的相关依据","question":"inspection reports signed dated kept life rope","device":"wire_rope","expected":["FB-6E6F1981BCBC","usace-wire-rope-controlled-excerpt"],"terms":["signed","签名"]},
+  {"name":"减少摩擦的润滑作用","question":"Which wire rope lubricant function reduces friction between wires?","device":"wire_rope","expected":["usace-wire-rope-controlled-excerpt"],"terms":["friction"]},
+  {"name":"钢丝绳内部润滑","question":"Which lubricant penetrates to the core of the wire rope?","device":"wire_rope","expected":["usace-wire-rope-controlled-excerpt"],"terms":["penetrating"]},
+  {"name":"中国来源范围为空","question":"检查报告应该保存多久？","jurisdiction":"CN","empty":true},
+  {"name":"不存在的记录编号","question":"DEMO-REC-999 的实际检查读数是什么？","device":"crane","empty":true},
+  {"name":"不相关知识应说明缺失","question":"核反应堆中子吸收截面如何计算？","empty":true},
+  {"name":"版本与设备范围不交叉","question":"wire rope lubrication","device":"wire_rope","document_ids":["DEMO-EXCEL"],"empty":true},
+  {"name":"仅指定版本的模拟记录","question":"readout mm document_version","device":"crane","jurisdiction":"DEMO","edition":"W1","document_ids":["DEMO-EXCEL"],"expected":["DEMO-EXCEL"],"terms":["mm"]}
+ ]
+}

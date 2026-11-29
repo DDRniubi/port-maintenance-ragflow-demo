@@ -1,0 +1,13 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+**/.env
+app/private
+app/outputs
+app/models
+native/private
+native/official-ui
+runtime
+validation
+*.zip
